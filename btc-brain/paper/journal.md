@@ -65,6 +65,18 @@ Kul paper P/L: **+$29.80 USDT** (5 trades, XM costs not deducted on #1–4).
 - What went wrong: no checklist before entry; closed long before target; exit data is approximate
 - Note: a small win from a rule-break is still a rule-break.
 
+## Trade #6 — SELL (short), XM demo — closed, -6.14 USD (-1R)
+
+- Opened: 25 Nov 2026, 13:44 IST · Entry: $58,896.65 · stop: $59,510 · Target 1: $57,066
+- Size: 0.01 lot (risk about $6.13; lot calc: 1,003.34 x 1% = 10.03 / 613.35 = 0.016 -> 0.01)
+- Exit: stop hit about $59,510.65 between ~22:19 and 22:46 IST on 25 Nov (Delta 22:30 IST hour high 59,533). Exit price is estimated from the demo balance change.
+- Result: -6.14 USD, -1R (planned risk only)
+- Thesis: 4H + 1H trend down; the 12:30 IST hour rejected $59,364 resistance and closed below $58,750 support on 1.22x volume
+- Grade: A+ · rules followed: yes (entry ~190 past ideal, under half the stop distance; news window clear)
+- What went right: stop was in place from the start, so the loss stayed at the planned ~$6; all rules followed
+- What went wrong: price reached $57,257 but turned before Target 1 ($57,066); the short came in extreme fear (F&G 13) and very stretched (-5.6 ATR below the 4H EMA50), and the oversold short-squeeze took the stop
+- Emotion risk: revenge trade after the loss — 1 hour pause was set, next size smaller
+
 ## Running score
 
 | # | Side | Entry | Result | P/L (USDT) |
@@ -74,6 +86,7 @@ Kul paper P/L: **+$29.80 USDT** (5 trades, XM costs not deducted on #1–4).
 | 3 | short | 63,625.0 | TP1 + breakeven | +7.84 |
 | 4 | short | 63,300.0 | TP1 + breakeven | +6.80 |
 | 5 | short (XM demo, manual) | 62,334.45 | manual close ~61,981 | +3.34 |
-| **Total** |  |  | 5 closed, 0 open | **+29.80** |
+| 6 | short (XM demo, A+) | 58,896.65 | stop hit | -6.14 |
+| **Total** |  |  | 6 closed, 0 open | **+23.66** |
 
-These five wins are a very small sample, taken in a few days, without XM costs, and with a strategy that failed the 3-month and 12-month backtests. Do not treat this as a reason to trade real money.
+These six trades (5 small wins, 1 loss) are a very small sample, taken in a few days, without XM costs, and with a strategy that failed the 3-month and 12-month backtests. Do not treat this as a reason to trade real money.

@@ -24,6 +24,8 @@ These come mainly from the v1 and advanced backtests, not from the four short pa
 
 - **Weekly review 22 Nov: 0/5 trades fit current rules.** All five ended green, but Target 1 was only ~1.1x–1.6x risk on #1–4 and #5 was manual. Green results with rule-breaks teach nothing about edge. From now: thesis + grade + Target 1 ≥ 3x written before entry, or no trade.
 
+- **Stretched short in extreme fear (Trade #6, 25 Nov).** A rule-following A+ short taken at F&G 13 and about -5.6 ATR below the 4H EMA50 was stopped by a short-squeeze bounce ($57.3k -> $61.6k). This is one more data point for the "skip very stretched entries" watch-list idea, not a new rule: it needs 5+ trades plus a backtest and walk-forward test before use.
+
 ## What we will not do yet
 
 - No live trading and no XM demo EA until the pass criteria in `rules/training-plan.md` are actually met and Rishi says "haan".

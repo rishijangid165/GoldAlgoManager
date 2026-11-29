@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-11-27T13:00:46Z",
-  "valid_until": "2026-11-27T17:00:00Z",
+  "generated_at": "2026-11-29T20:55:04Z",
+  "valid_until": "2026-11-30T02:45:00Z",
   "symbol": "XAUUSD",
   "bias": "NONE",
   "entry_zone": {
@@ -15,7 +15,7 @@
   ],
   "confidence": 0,
   "max_risk_pct": 0.25,
-  "rationale": "Stand aside, Fri NY open (13:01Z, US half-day). London range LOCKED 08-13Z: 3658.19-3685.24 (27.05). 12Z 1H closed 3669.5, now 3665 just under 1H MA200 3665; D LH/LL below MA50 4018/MA200 4374 (down), 4H 3665 above MA50 3644.3 (not down) -> no D+4H alignment, long impossible. No FOMC, no Donchian (20d high 4148.5), Asia off (width). NY short only if 4H closes <3644 and first 1H close <3658.19 (not <3644.7) by 17:00Z. No chase.",
+  "rationale": "Stand aside, Sun 20:55Z market closed (reopens 23:00Z). Fri close 3652.8: D LH/LL below MA50/MA200 (down), Fri +2.5% rebound off 15-mo low; 4H mixed at MA50. No FOMC (9 Dec), no Donchian (20d high ~4148), NY setup only Mon 13-17Z with D+4H alignment; Asia breakout only if clean. Flat. Next HI: NFP 4 Dec 13:30Z.",
   "news_blackout": [],
   "kill_switch": false
 }

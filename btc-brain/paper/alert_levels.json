@@ -20,7 +20,7 @@
       65500,
       66800
     ],
-    "note": "25 Nov 23:50 IST: short-squeeze from 57,257 to 60,083. Resistance 60,000-60,400 / 60,615-60,750; support 59,364-59,500, 58,750, 58,000. | 26 Nov 21:40 IST: intraday support ~59,890 (wick low, 4.6x vol); resistance 60,940-61,100. | 27 Nov 20:19 IST: dump to 59,350; 60,356-60,400 now resistance, intraday support 59,350."
+    "note": "25 Nov 23:50 IST: short-squeeze from 57,257 to 60,083. Resistance 60,000-60,400 / 60,615-60,750; support 59,364-59,500, 58,750, 58,000. | 26 Nov 21:40 IST: intraday support ~59,890 (wick low, 4.6x vol); resistance 60,940-61,100. | 27 Nov 20:19 IST: dump to 59,350; 60,356-60,400 now resistance, intraday support 59,350. | 29 Nov 14:47 IST: dump to 58,411.5 on 3x vol; 58,750-58,900 now resistance; intraday support 58,411, then 58,000, 57,250."
   },
-  "last_check": "2026-11-29 07:42 IST: 06:30 IST 1H closed 59,220.5 (lo 59,106), vol 0.29x. 07:30 IST hour forming: wicked 59,386 (above res 59,364), now ~59,317, vol low. Watch for rejection-short at 59,364 on 08:30 IST close only if vol >1.2x. 4H DOWN. NO TRADE. 0 XM positions (bal 1024.17)."
+  "last_check": "2026-11-29 22:42 IST: 21:30 IST 1H closed 60,089 green (vol ~1.15x). 4H (17:30 IST close 59,957.5) still DOWN vs EMA50 60,430. Price pushing into 60,000-60,400 res; no red rejection -> no trade. 0 XM positions."
 }

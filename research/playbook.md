@@ -129,6 +129,7 @@ Rules are unchanged, and nothing is loosened to rescue it. Still publish it when
 ### Invalid / skip
 
 - Second or later close-break of the same London range the same day.
+- A close-break that happens inside a news blackout still counts as the day's **first** break. Any later close outside the range is a second break, so it is not traded (weekly review 2026-11-28, GDP/PCE day 25 Nov).
 - 4H-only trend without daily agreement (tested; did not clear PF 1.20).
 - After 12:00 ET — no new entries under this rule.
 - A pullback to London mid / VWAP is **not** this setup (tested separately; failed the 2012–2023 check).
@@ -286,6 +287,7 @@ Weekend study 2026-11-15 (full broker M1, 14 new ideas plus 12 exits, Holm-corre
   - Asia + D+4H with a chandelier exit.
   - Prior-session high/low first break at the NY open with D+4H.
   - Asia-session long drift (+0.03% a session, mostly 2024–2026).
+- Chase filter cost: log every half-range / 3× ATR chase-skip as a shadow paper line with hypothetical R (2026-11-28 review: 2 skips ≈ +0.9R missed vs ~2–3R saved by the blackout/first-break filters). Revisit only after ≥15 shadow lines.
 - A second “core trend” slot so a Donchian long can run beside the tactical book. Not adopted; would need an explicit risk-budget decision.
 
 ---

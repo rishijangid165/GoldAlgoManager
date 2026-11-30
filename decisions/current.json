@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T07:48:17Z",
-  "valid_until": "2026-11-30T10:15:00Z",
+  "generated_at": "2026-11-30T08:53:26Z",
+  "valid_until": "2026-11-30T12:15:00Z",
   "symbol": "XAUUSD",
   "bias": "NONE",
   "entry_zone": {
@@ -15,7 +15,7 @@
   ],
   "confidence": 0,
   "max_risk_pct": 0.25,
-  "rationale": "Stand aside, Mon 07:48Z (Asia close). Asia range 3646.6-3704.6 (58, wide; both ends swept: reopen spike 3704.6 double top, 07Z flush to 3646.6 reclaimed). Chop ~3657 at 1H MA20/MA200. D LH/LL below MA50 4004 (down); 4H above MA50 3625, RSI 57 (mixed) -> NY gate not aligned. No FOMC (9 Dec), no Donchian (20d high 4148.5). Flat. Next HI: NFP 4 Dec 13:30Z.",
+  "rationale": "Stand aside, Mon 08:53Z (London). Price 3655 inside Asia range 3646.6-3704.6; London tested 3646.9 and held (no break). Asia range wide, both ends swept -> no clean Asia breakout. D LH/LL below MA50 4004 (down); 4H above MA50 3625, RSI ~55 (mixed) -> NY London-break (probation) gate not aligned. No FOMC (9 Dec), no Donchian. Flat. Next HI: NFP 4 Dec 13:30Z.",
   "news_blackout": [],
   "kill_switch": false
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T20:50:13Z",
-  "valid_until": "2026-12-01T01:00:00Z",
+  "generated_at": "2026-11-30T23:55:52Z",
+  "valid_until": "2026-12-01T05:45:00Z",
   "symbol": "XAUUSD",
   "bias": "NONE",
   "entry_zone": {
@@ -15,7 +15,7 @@
   ],
   "confidence": 0,
   "max_risk_pct": 0.25,
-  "rationale": "Stand aside, Mon 20:49Z (15:49 ET, late NY/pre-rollover). Price 3628, drifting 3625-3644 below 1H MA20 3650; day range 3608.5-3704.6. NY window over (first London-range break skipped, D+4H not aligned). D down below MA20 3814/MA50 4004; 4H flat around MA20/MA50 3613-3616. No FOMC (9 Dec). Donchian: 20d high ~4148, no breakout possible at 18:00 ET open. Asia not active. Flat. Next HI: NFP 4 Dec 13:30Z.",
+  "rationale": "Stand aside, Mon 23:55Z (18:55 ET, Asia open). Price 3621.7, new low 3619.4 under 1H MA20 3647/MA50 3637/MA200 3634; Mon range 3608.5-3704.6. D down below MA20 3799/MA50 3989; 4H flat around MA20/MA50 3613-3618. No FOMC (9 Dec). Donchian: 20d high ~4148, no breakout at 18:00 ET open. Asia range not yet formed. Flat. Next HI: NFP 4 Dec 13:30Z.",
   "news_blackout": [],
   "kill_switch": false
 }

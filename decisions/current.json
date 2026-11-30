@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T23:49:05Z",
-  "valid_until": "2026-11-30T05:45:00Z",
+  "generated_at": "2026-11-30T02:47:41Z",
+  "valid_until": "2026-11-30T08:15:00Z",
   "symbol": "XAUUSD",
   "bias": "NONE",
   "entry_zone": {
@@ -15,7 +15,7 @@
   ],
   "confidence": 0,
   "max_risk_pct": 0.25,
-  "rationale": "Stand aside, Sun 23:50Z (Mon Asia open). Gap/spike +50 at reopen to 3703, now ~3686 (Fri close 3652.8). D LH/LL below MA50 4005/MA200 4367 (down); 4H above MA50 3632, RSI 62 (mixed). No FOMC (9 Dec), no Donchian (20d high 4148.5). Asia range locks 08:00Z; NY setup only 13-17Z with D+4H alignment. Flat. Next HI: NFP 4 Dec 13:30Z.",
+  "rationale": "Stand aside, Mon 02:50Z (Asia). Reopen spike to 3704.6 (swept Fri high 3685) faded to ~3662; double top 3703-3705. D LH/LL below MA50 4004/MA200 4367 (down); 4H above MA50 3628, RSI 58 (mixed). No FOMC (9 Dec), no Donchian (20d high 4148.5). Asia range locks 08:00Z; NY setup only 13-17Z with D+4H alignment. Flat. Next HI: NFP 4 Dec 13:30Z.",
   "news_blackout": [],
   "kill_switch": false
 }

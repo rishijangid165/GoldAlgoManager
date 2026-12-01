@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T11:48:12Z",
-  "valid_until": "2026-12-01T14:00:00Z",
+  "generated_at": "2026-12-01T12:57:14Z",
+  "valid_until": "2026-12-01T17:15:00Z",
   "symbol": "XAUUSD",
   "bias": "NONE",
   "entry_zone": {
@@ -15,7 +15,7 @@
   ],
   "confidence": 0,
   "max_risk_pct": 0.5,
-  "rationale": "Stand aside, Tue 11:48Z (06:48 ET, late London). Price 3662.5; 13:00 srv hour broke the London high 3658.65 to 3670.1 then faded to 3662. Up-break is against the daily downtrend (D below MA20 3801/MA50 3989); 4H up above MA20/MA50 3627/3607 - not aligned, so no NY long under the probation rules. Asia breakout skipped (too wide). No FOMC (9 Dec), Donchian 20d high ~4148 far. London range locks 13:00Z at the next run. Flat. Next HI: NFP 4 Dec 13:30Z.",
+  "rationale": "Stand aside, Tue 12:56Z (07:56 ET, NY open). Price 3665; London range locked 3640.74-3677.37 (03:00-08:00 ET). D down (below MA50 3990/MA200 4359) but 4H close 3645.8 above MA50 3607 - D+4H not aligned either way, so no NY London-range break (probation) long or short today unless 4H flips. Asia skipped (too wide). No FOMC (9 Dec), Donchian 20d high far. Flat. Next HI: NFP 4 Dec 13:30Z.",
   "news_blackout": [],
   "kill_switch": false
 }

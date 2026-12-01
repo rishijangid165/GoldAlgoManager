@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T10:00:19Z",
-  "valid_until": "2026-12-01T12:00:00Z",
+  "generated_at": "2026-12-01T10:52:25Z",
+  "valid_until": "2026-12-01T13:15:00Z",
   "symbol": "XAUUSD",
   "bias": "NONE",
   "entry_zone": {
@@ -15,7 +15,7 @@
   ],
   "confidence": 0,
   "max_risk_pct": 0.5,
-  "rationale": "Stand aside, Tue 10:00Z (05:00 ET, London). Price 3646; London so far 3640.7-3658.7 (locks 13:00Z), 11Z 15M rejected 3658.7 back to 3646. D down below MA20 3800/MA50 3989; 4H up above MA20/MA50 3623/3609; 1H at MA50 3648 = chop. Asia breakout skipped (range too wide). No FOMC (9 Dec), Donchian 20d high ~4148 far. NY window (probation) needs D+4H alignment, not aligned now. Flat. Next HI: NFP 4 Dec 13:30Z.",
+  "rationale": "Stand aside, Tue 10:52Z (05:52 ET, London). Price 3652; London so far 3640.7-3658.7 (locks 13:00Z), chopping 3645-3657 around 1H MA50 3648.5. D down below MA20 3800/MA50 3989; 4H up above MA20/MA50 3627/3607 - not aligned. Asia breakout skipped (range too wide). No FOMC (9 Dec), Donchian 20d high ~4148 far. NY window (probation) needs D+4H alignment. Flat. Next HI: NFP 4 Dec 13:30Z.",
   "news_blackout": [],
   "kill_switch": false
 }

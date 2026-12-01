@@ -249,3 +249,4 @@ Owner asked for a full-night research pass: gold behaviour from the start of ava
 - 2026-12-01 19:45 IST NY close check: 1H rejected London high 3677 and closed 3643.8 just above London low 3640.7; no close-break, D down/4H above MA50 not aligned -> NONE kept.
 - 2026-12-01 20:46 IST NY close check: 1H wicked to 3627 below London low 3640.7 but closed 3651.9 back inside; 4H still above MA50 -> NONE kept; running bar at 3618.
 - 2026-12-01 21:41 IST NY close check: first 1H close below London low (3605.3 vs 3640.7) came as a 47-pt momentum bar = 35.5 beyond the level, almost 2x the half-range no-chase limit, and 4H still not closed below MA50 -> NONE; shadow chase-skip logged.
+- 2026-12-01 22:43 IST NY close check: 11-12 ET 1H closed 3610.4, still 30 below London low (beyond 18.3 no-chase) and 4H above MA50 -> NONE, republished to 19:00Z; window closed with no probation trade; shadow chase-short ~flat.

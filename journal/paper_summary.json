@@ -275,8 +275,8 @@
     "backfill_closed": 9,
     "live_closed": 5
   },
-  "generated_utc": "2026-12-01T21:04Z",
-  "generated_ist": "2026-12-02 02:34 IST",
+  "generated_utc": "2026-12-01T23:50Z",
+  "generated_ist": "2026-12-02 05:20 IST",
   "data_source": "mt5_broker_live",
   "last_completed_bar_ist": "2026-12-02 01:30 IST",
   "backfill_start_ist": "2026-10-16 09:30 IST",
@@ -293,6 +293,6 @@
     "equity": 99673.93,
     "margin": 0.0,
     "profit": 0.0,
-    "pulled_at_utc": "2026-12-01T21:04:33.208170+00:00"
+    "pulled_at_utc": "2026-12-01T23:50:47.426778+00:00"
   }
 }

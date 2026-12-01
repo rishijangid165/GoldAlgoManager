@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T02:47:47Z",
-  "valid_until": "2026-12-01T08:45:00Z",
+  "generated_at": "2026-12-01T07:52:26Z",
+  "valid_until": "2026-12-01T10:00:00Z",
   "symbol": "XAUUSD",
   "bias": "NONE",
   "entry_zone": {
@@ -14,8 +14,8 @@
     0.0
   ],
   "confidence": 0,
-  "max_risk_pct": 0.25,
-  "rationale": "Stand aside, Tue 02:47Z (21:47 ET, Asia). Price 3620.5; Asia swept Mon low 3608.5 and 3600 to 3587.3, then reclaimed to 3620 (range so far 3587.3-3635.6, forming until 08:00Z). Back near 4H MA20/MA50 3611-3619, under 1H MA20/MA50 3638-3639. D down below MA20 3799/MA50 3989. No FOMC (9 Dec). Donchian: 20d high ~4148, none. No Asia breakout yet; NY window later. Flat. Next HI: NFP 4 Dec 13:30Z.",
+  "max_risk_pct": 0.5,
+  "rationale": "Stand aside, Tue 07:52Z (02:52 ET, Asia close). Price 3647.7; Asia range 3587.3-3650.9 (3.6) is wider than 3x 1H ATR (57.6) -> Asia breakout skipped per playbook; an upside break would also be against the daily downtrend. D down below MA20 3800/MA50 3989; 4H turning up above MA20/MA50 3623/3609; 1H at MA50 3646.5. No FOMC (9 Dec). Donchian 20d high ~4148, none. London range forms next; NY window (probation) later needs D+4H alignment. Flat. Next HI: NFP 4 Dec 13:30Z.",
   "news_blackout": [],
   "kill_switch": false
 }

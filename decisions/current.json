@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T12:57:14Z",
-  "valid_until": "2026-12-01T17:15:00Z",
+  "generated_at": "2026-12-01T17:14:46Z",
+  "valid_until": "2026-12-01T19:00:00Z",
   "symbol": "XAUUSD",
   "bias": "NONE",
   "entry_zone": {
@@ -15,7 +15,7 @@
   ],
   "confidence": 0,
   "max_risk_pct": 0.5,
-  "rationale": "Stand aside, Tue 12:56Z (07:56 ET, NY open). Price 3665; London range locked 3640.74-3677.37 (03:00-08:00 ET). D down (below MA50 3990/MA200 4359) but 4H close 3645.8 above MA50 3607 - D+4H not aligned either way, so no NY London-range break (probation) long or short today unless 4H flips. Asia skipped (too wide). No FOMC (9 Dec), Donchian 20d high far. Flat. Next HI: NFP 4 Dec 13:30Z.",
+  "rationale": "Stand aside, Tue 17:14Z (12:14 ET, NY window closed). 11-12 ET 1H closed 3610.4, 30 below London low 3640.74 (range 3640.74-3677.37) - beyond half-range no-chase limit 18.3; last closed 4H 3643.8 still above MA50 3604.7 so D+4H not aligned. No probation short. No FOMC (9 Dec), Donchian high far. Flat. Next HI: NFP 4 Dec 13:30Z.",
   "news_blackout": [],
   "kill_switch": false
 }

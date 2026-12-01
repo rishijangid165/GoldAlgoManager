@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T17:57:51Z",
-  "valid_until": "2026-12-01T23:00:00Z",
+  "generated_at": "2026-12-01T21:04:10Z",
+  "valid_until": "2026-12-02T01:00:00Z",
   "symbol": "XAUUSD",
   "bias": "NONE",
   "entry_zone": {
@@ -15,7 +15,7 @@
   ],
   "confidence": 0,
   "max_risk_pct": 0.5,
-  "rationale": "Stand aside, Tue 17:58Z (12:58 ET, post-NY). Price 3600.8 near day low 3587.3, D down (RSI 36, < MA20 3797.8); last closed 4H 3643.8 > MA50 3604.5, running 4H 3600.8 testing it -> D+4H still not aligned at close. NY window shut, no probation trade. No FOMC (9 Dec), Donchian 20d high far. Flat. Next HI: NFP 4 Dec 13:30Z.",
+  "rationale": "Stand aside, Tue 21:05Z (16:05 ET, late NY). Price 3610 after 3595.9 low; D down (RSI 36, < MA20 3798); 16:00 srv 4H closed 3597.1 < MA50 3602 -> D+4H now aligned down but NY window shut, no probation trade. No FOMC (9 Dec), no Donchian long (D down). Asia range not formed. Flat. Next HI: NFP 4 Dec 13:30Z.",
   "news_blackout": [],
   "kill_switch": false
 }

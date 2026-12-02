@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T08:55:50Z",
-  "valid_until": "2026-12-02T11:00:00Z",
+  "generated_at": "2026-12-02T09:53:11Z",
+  "valid_until": "2026-12-02T13:30:00Z",
   "symbol": "XAUUSD",
   "bias": "NONE",
   "entry_zone": {
@@ -15,7 +15,7 @@
   ],
   "confidence": 0,
   "max_risk_pct": 0.5,
-  "rationale": "Stand aside, Wed 08:55Z (03:55 ET, London open). D down (RSI 37.5, < MA20 3776); 4H 3622 above MA50 3600.5 -> D+4H mixed. Asia range locked 3570.8-3624.0 (53.3 > 3x1H ATR 52.5 cap). London poked Asia high to 3626.8, no 1H close above; an upside break is counter to the daily trend -> no setup (4). No FOMC, no Donchian long. Flat. Next HI: NFP 4 Dec 13:30Z.",
+  "rationale": "Stand aside, Wed 09:55Z (04:55 ET, London). D down (RSI 37.5, < MA20 3776); 4H 3623 above MA50 3600.5 -> D+4H mixed. Asia range 3570.8-3624.0 (53.3 > 3x1H ATR cap). London 1H closed 3624.7 just above Asia high, stalled 3628.7 under 1H MA50 3629; upside break is counter to the daily trend -> no setup (4). No FOMC, no Donchian long (20d hi 4148.5). Flat. 18:30 IST run locks London range for NY window. Next HI: NFP 4 Dec 13:30Z.",
   "news_blackout": [],
   "kill_switch": false
 }

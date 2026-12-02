@@ -1,6 +1,6 @@
 {
-  "generated_at_ist": "2026-12-03 02:28:52 IST",
-  "generated_at_utc": "2026-12-02T20:58:52Z",
+  "generated_at_ist": "2026-12-03 05:27:07 IST",
+  "generated_at_utc": "2026-12-02T23:57:07Z",
   "timezone_label": "IST (Asia/Kolkata)",
   "account": {
     "server": "MetaQuotes-Demo",
@@ -22,11 +22,11 @@
     "first_ea_start_equity": 99977.46,
     "first_ea_start_equity_at_ist": "2026-11-13 05:50:05 IST",
     "last_terminal_sync_positions": 0,
-    "last_terminal_sync_ist": "2026-12-03 02:28:52 IST"
+    "last_terminal_sync_ist": "2026-12-03 05:27:08 IST"
   },
   "live_account": {
     "state": "live",
-    "pulled_at_ist": "2026-12-03 02:28:52 IST",
+    "pulled_at_ist": "2026-12-03 05:27:08 IST",
     "balance": 99673.93,
     "equity": 99673.93,
     "open_profit": 0.0,
@@ -508,10 +508,10 @@
       "backfill_closed": 9,
       "live_closed": 5
     },
-    "generated_utc": "2026-12-02T20:58Z",
-    "generated_ist": "2026-12-03 02:28 IST",
+    "generated_utc": "2026-12-02T23:57Z",
+    "generated_ist": "2026-12-03 05:27 IST",
     "data_source": "mt5_broker_live",
-    "last_completed_bar_ist": "2026-12-03 00:30 IST",
+    "last_completed_bar_ist": "2026-12-03 01:30 IST",
     "backfill_start_ist": "2026-10-16 09:30 IST",
     "live_start_ist": "2026-11-14 05:30 IST",
     "pending_signals": {},
@@ -526,7 +526,7 @@
       "equity": 99673.93,
       "margin": 0.0,
       "profit": 0.0,
-      "pulled_at_utc": "2026-12-02T20:58:51.066130+00:00"
+      "pulled_at_utc": "2026-12-02T23:57:06.845179+00:00"
     },
     "trades": [
       {
@@ -895,15 +895,15 @@
     "tp2": 0.0,
     "confidence": 0,
     "max_risk_pct": 0.5,
-    "generated_at_ist": "2026-12-03 02:28:32 IST",
-    "valid_until_ist": "2026-12-03 08:30 IST",
-    "valid_until_utc": "2026-12-03T03:00:00Z",
+    "generated_at_ist": "2026-12-03 05:26:38 IST",
+    "valid_until_ist": "2026-12-03 11:00 IST",
+    "valid_until_utc": "2026-12-03T05:30:00Z",
     "expired": false,
     "kill_switch": false,
     "in_news_blackout": false,
     "news_blackout": [],
     "next_blackout": null,
-    "rationale": "Stand aside, Wed 20:59Z (15:59 ET, off-hours). Gold held the rebound, 3662 near day high zone (Wed H 3679.8 L 3570.8); daily still down (< MA20 3778/MA50 3976/MA200 4351, RSI 41), 4H up (> MA50 3606) -> D+4H mixed. NY window closed, no FOMC, no Donchian long at 18:00 ET (20d hi 4148.5), Asia range not yet formed (locks 08:00Z). Flat. Next HI: NFP 4 Dec 13:30Z.",
+    "rationale": "Stand aside, Wed 23:57Z (18:57 ET, Asia open). Gold slipped from Wed close 3662 to 3642.6 in the first hour (Wed H 3679.8 L 3570.8); daily still down (< MA20 3755/MA50 3963/MA200 4343, RSI 40), 4H flat-up (> MA50 3609, RSI 53) -> D+4H mixed. No FOMC; no Donchian long at 18:00 ET (20d hi 4148.5); NY window closed; Asia range forming (locks 08:00Z). Flat. Next HI: NFP 4 Dec 13:30Z.",
     "status": "flat",
     "source": "/workspace/gold-algo/decisions/current.json"
   },
@@ -912,7 +912,7 @@
   "ea": {
     "name": "GoldAIBridge",
     "chart": "XAUUSD M15",
-    "last_decision_read_ist": "2026-12-03 02:26:37 IST",
+    "last_decision_read_ist": "2026-12-03 03:46:59 IST",
     "last_decision_bias": "NONE"
   },
   "trades": [
@@ -993,10 +993,10 @@
       "sort": "2026-11-13T07:41:28+02:00"
     },
     {
-      "t": "2026-12-03 02:28 IST",
+      "t": "2026-12-03 05:27 IST",
       "label": "Last known balance",
       "equity": 100046.1,
-      "sort": "2026-12-03T02:28:52.063170+05:30"
+      "sort": "2026-12-03T05:27:07.804746+05:30"
     }
   ],
   "stats": {
@@ -1113,7 +1113,7 @@
     }
   ],
   "notes": [
-    "Balance and equity are live from MT5 (pulled 2026-12-03 02:28:52 IST).",
+    "Balance and equity are live from MT5 (pulled 2026-12-03 05:27:08 IST).",
     "All live money figures come from MT5 result files, the EA journal, and MQL5 logs. No live broker quote is shown unless a file has a fresh one.",
     "Today's P&L vs the $100,046.10 start-of-day reference is $0.00 because both closed demo trades settled before that reference was recorded. Their combined P&L is +46.15 (including swap), which is already inside the current balance."
   ],

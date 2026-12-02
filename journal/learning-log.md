@@ -264,3 +264,4 @@ Owner asked for a full-night research pass: gold behaviour from the start of ava
 - 2026-12-02 19:40 IST: NY close check — 08:00 ET 1H broke London high, swept Tue high 3677.4 to 3679.8 and closed 3660 (18 past level, > no-chase), counter-daily -> NONE kept (12:47Z file to 17:15Z), flat. Lesson: the first NY bar's buy-side sweep of the prior-day high in a daily downtrend often fades back — the D-trend gate and no-chase limit both kept us out.
 - 2026-12-02 20:43 IST: NY 09-10 ET 1H inside bar (C 3658.2) above London high after 13Z sweep; D down/4H up mixed, no setup 3 trigger, NONE kept.
 - 2026-12-02 21:42 IST: NY 10-11 ET 1H pulled back to London high (L 3636.4, C 3649.7), D down/4H up mixed, no trigger, NONE kept.
+- 2026-12-02 22:43 IST: NY 11-12 ET 1H C 3646.0, D/4H mixed all session, NY window closed with no trigger, NONE.

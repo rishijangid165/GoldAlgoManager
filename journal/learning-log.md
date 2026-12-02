@@ -265,3 +265,4 @@ Owner asked for a full-night research pass: gold behaviour from the start of ava
 - 2026-12-02 20:43 IST: NY 09-10 ET 1H inside bar (C 3658.2) above London high after 13Z sweep; D down/4H up mixed, no setup 3 trigger, NONE kept.
 - 2026-12-02 21:42 IST: NY 10-11 ET 1H pulled back to London high (L 3636.4, C 3649.7), D down/4H up mixed, no trigger, NONE kept.
 - 2026-12-02 22:43 IST: NY 11-12 ET 1H C 3646.0, D/4H mixed all session, NY window closed with no trigger, NONE.
+- 2026-12-02 23:28 IST: post-NY decision check — gold reversed 3570.8 -> 3679.8, ~3655 now; D down vs 4H up so no aligned setup all day, NONE to 23:00Z (816c731), flat. Ops: terminal hung (IPC timeout, MetaQuotes-Demo disconnected 17:41Z, not reconnecting) though the process was alive — the watchdog only checks the process, so killed it and it came back clean. Lesson: a live PID is not a healthy terminal; a failing IPC init plus a "connection lost" last log line means restart.

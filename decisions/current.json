@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T17:58:02Z",
-  "valid_until": "2026-12-02T23:00:00Z",
+  "generated_at": "2026-12-02T20:58:32Z",
+  "valid_until": "2026-12-03T03:00:00Z",
   "symbol": "XAUUSD",
   "bias": "NONE",
   "entry_zone": {
@@ -15,7 +15,7 @@
   ],
   "confidence": 0,
   "max_risk_pct": 0.5,
-  "rationale": "Stand aside, Wed 17:58Z (12:58 ET, post-NY). Gold rebounded 3570.8 -> 3679.8 today, now 3654.8 above London range 3612.4-3641.9; daily still down (close < MA50 3975.8/MA200 4350.9, RSI 40), 4H up (> MA50 3604.5) -> D+4H mixed, NY probation window closed with no aligned break. No FOMC, no Donchian long (20d hi 4148.5). Flat. Next HI: NFP 4 Dec 13:30Z.",
+  "rationale": "Stand aside, Wed 20:59Z (15:59 ET, off-hours). Gold held the rebound, 3662 near day high zone (Wed H 3679.8 L 3570.8); daily still down (< MA20 3778/MA50 3976/MA200 4351, RSI 41), 4H up (> MA50 3606) -> D+4H mixed. NY window closed, no FOMC, no Donchian long at 18:00 ET (20d hi 4148.5), Asia range not yet formed (locks 08:00Z). Flat. Next HI: NFP 4 Dec 13:30Z.",
   "news_blackout": [],
   "kill_switch": false
 }

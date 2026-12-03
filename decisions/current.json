@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-03T02:56:57Z",
-  "valid_until": "2026-12-03T08:00:00Z",
+  "generated_at": "2026-12-03T05:57:19Z",
+  "valid_until": "2026-12-03T09:30:00Z",
   "symbol": "XAUUSD",
   "bias": "NONE",
   "entry_zone": {
@@ -15,7 +15,7 @@
   ],
   "confidence": 0,
   "max_risk_pct": 0.5,
-  "rationale": "Stand aside, Thu 02:57Z (21:57 ET Wed, Asia). Gold dipped to 3637.7 in the first Asia hours then rallied to 3678.9, testing Wed high 3679.8 (now ~3668). Daily still down (< MA20 3757/MA50 3964/MA200 4344, RSI 41); 4H up (> MA20 3636/MA50 3612, RSI 58) -> D+4H mixed. No FOMC; no Donchian long (20d hi 4148.5); NY window closed; Asia range still forming (locks 08:00Z). Flat. Next HI: NFP 4 Dec 13:30Z.",
+  "rationale": "Stand aside, Thu 05:56Z (00:56 ET, late Asia/pre-London). Gold faded from 3678.9 (just under Wed H 3679.8) to 3646.3, now ~3655 mid-range. Daily down (< MA20 3756/MA50 3964, RSI 40); 4H up (> MA20 3635/MA50 3612, RSI 55) -> D+4H mixed. No FOMC; no Donchian long (20d hi 4148.5); NY window opens 13:00Z; Asia range 3637.7-3678.9 (wide, locks 08:00Z), price mid-range so no clean Asia break. Flat. Next HI: NFP 4 Dec 13:30Z.",
   "news_blackout": [],
   "kill_switch": false
 }

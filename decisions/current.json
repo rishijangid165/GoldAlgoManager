@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-03T20:52:49Z",
-  "valid_until": "2026-12-04T02:45:00Z",
+  "generated_at": "2026-12-03T23:47:34Z",
+  "valid_until": "2026-12-04T05:45:00Z",
   "symbol": "XAUUSD",
   "bias": "NONE",
   "entry_zone": {
@@ -15,7 +15,7 @@
   ],
   "confidence": 0,
   "max_risk_pct": 0.5,
-  "rationale": "Stand aside, Thu 20:52Z (15:52 ET). Day closing at 3743 after rejecting 3778 near the falling daily MA20 3760; daily downtrend (< MA50 3965 / MA200 4344), 4H above MA20/50 but below MA200 3876. NY London-range window closed with no aligned break. No FOMC; no Donchian long at 18:00 ET (20d high ~4148). Asia-range breakout (probation) only if clean and outside the NFP blackout. Flat. Next HI: NFP Fri 4 Dec 13:30Z (blackout 13:00-15:00Z).",
+  "rationale": "Stand aside, Thu 23:47Z (18:47 ET, Asia open). Gold gapped lower to 3729 after closing 3742 under the falling daily MA20 3744; daily downtrend (< MA50 3954 / MA200 4337), 4H lower highs under MA200 3874. No FOMC; no Donchian long at the 18:00 ET open (20d high ~4148). Asia range still forming - Asia breakout (probation 0.25%) only if clean and outside the NFP blackout. Flat. Next HI: NFP Fri 4 Dec 13:30Z (blackout 13:00-15:00Z).",
   "news_blackout": [],
   "kill_switch": false
 }

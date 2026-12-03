@@ -279,3 +279,4 @@ Owner asked for a full-night research pass: gold behaviour from the start of ava
 - 2026-12-03 19:41 IST: NY 1st check — 13Z 1H wicked 3778 above London high 3759.77 but closed inside (3749.7), then faded to 3739; failed break + unaligned D/4H gate = NONE kept. Lesson: wick-only breaks of an extended (RSI 73) London range are traps; wait for a close.
 - 2026-12-03 20:36 IST: 14Z 1H closed 3764 above London high 3759.77 after the earlier wick-fail; long break gated off (D down, 4H below MA200) -> NONE. Watch if counter-trend breaks like this keep running (track for gate review).
 - 2026-12-03 21:43 IST: post-break chop at London high (~3758), counter-trend close-break of 15Z had no follow-through; NONE kept.
+- 2026-12-03 22:42 IST: NY window closed with no trade; the counter-trend breaks above the London high (wick at 19:30, close at 20:30) both faded back inside to 3745 -> the trend gate kept us out of a losing long.

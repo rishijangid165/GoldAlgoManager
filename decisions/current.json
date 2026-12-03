@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-03T11:52:21Z",
-  "valid_until": "2026-12-03T14:00:00Z",
+  "generated_at": "2026-12-03T12:52:28Z",
+  "valid_until": "2026-12-03T18:30:00Z",
   "symbol": "XAUUSD",
   "bias": "NONE",
   "entry_zone": {
@@ -15,7 +15,7 @@
   ],
   "confidence": 0,
   "max_risk_pct": 0.5,
-  "rationale": "Stand aside, Thu 11:52Z (06:52 ET, London). Gold broke the Asia high 3690.3 (1H close 3699 at 09:00Z) and ran to 3747.5 on a soft ADP print, now ~3741 just under daily MA20 3760; 1H RSI 71, 15M RSI 77 - extended, no chase. Daily down (< MA20 3760/MA50 3965), 4H up -> D+4H mixed, so the NY London-range break (probation) is gated off. Asia breakout skipped (TP1 1.5R ~3796 beyond D MA20). No FOMC; no Donchian long (20d hi 4148.5). Flat. Next HI: NFP 4 Dec 13:30Z.",
+  "rationale": "Stand aside through the NY window, Thu 12:52Z (07:52 ET). London range (08:00-13:00Z) ~3647.85-3759.77 so far (final at the 13:00Z close; NY check confirms). Gold squeezed from 3652 to 3759.8 on soft ADP + silver, tagging daily MA20 3761; 1H RSI 73 - extended. Trend gate for the NY London-range break (probation): daily close < MA50 3966/MA200 4344 (down) but 4H > MA50 3616 / < MA200 3880 (not aligned) -> no long or short today. No FOMC; no Donchian long (20d hi 4148.5); Asia breakout skipped earlier. Flat. Next HI: NFP 4 Dec 13:30Z.",
   "news_blackout": [],
   "kill_switch": false
 }

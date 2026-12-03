@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-03T12:52:28Z",
-  "valid_until": "2026-12-03T18:30:00Z",
+  "generated_at": "2026-12-03T17:49:47Z",
+  "valid_until": "2026-12-03T23:45:00Z",
   "symbol": "XAUUSD",
   "bias": "NONE",
   "entry_zone": {
@@ -15,7 +15,7 @@
   ],
   "confidence": 0,
   "max_risk_pct": 0.5,
-  "rationale": "Stand aside through the NY window, Thu 12:52Z (07:52 ET). London range (08:00-13:00Z) ~3647.85-3759.77 so far (final at the 13:00Z close; NY check confirms). Gold squeezed from 3652 to 3759.8 on soft ADP + silver, tagging daily MA20 3761; 1H RSI 73 - extended. Trend gate for the NY London-range break (probation): daily close < MA50 3966/MA200 4344 (down) but 4H > MA50 3616 / < MA200 3880 (not aligned) -> no long or short today. No FOMC; no Donchian long (20d hi 4148.5); Asia breakout skipped earlier. Flat. Next HI: NFP 4 Dec 13:30Z.",
+  "rationale": "Stand aside, Thu 17:50Z (12:50 ET). NY London-range window closed with no trade: both breaks above the London high 3759.77 (13Z wick 3778, 14-16Z closes) faded back inside; now 3745. Trend gate never aligned (daily < MA50 3965/MA200 4344, 4H > MA50 3619 but < MA200 3878). No FOMC; no Donchian long at 18:00 ET (20d hi ~4148). Asia breakout next session only if clean and before NFP blackout. Flat. Next HI: NFP Fri 4 Dec 13:30Z (blackout 13:00-15:00Z).",
   "news_blackout": [],
   "kill_switch": false
 }

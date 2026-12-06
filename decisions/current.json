@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T13:01:17Z",
-  "valid_until": "2026-12-04T18:00:00Z",
+  "generated_at": "2026-12-06T20:56:51Z",
+  "valid_until": "2026-12-07T02:45:00Z",
   "symbol": "XAUUSD",
   "bias": "NONE",
   "entry_zone": {
@@ -15,13 +15,7 @@
   ],
   "confidence": 0,
   "max_risk_pct": 0.5,
-  "rationale": "Stand aside, Fri 13:01Z (08:01 ET, NY open). London range LOCKED 3630.58-3658.39 (27.8; 1H ATR 17.9). Gold ~3643 after -2.7% day, under falling daily MA20 3740 (daily down < MA50 3952 / MA200 4337) but 4H close 3643 is above 4H MA50 3622 -> daily+4H NOT both down, no London-break short yet; longs banned vs daily trend. Watch (probation 0.25%): first NY 1H close < 3630.58 with 4H < MA50, outside NFP blackout 13:00-15:00Z, by 12:00 ET; a close inside the blackout counts as the first break (not traded). No FOMC; no Donchian long (20d high 4148.5). Friday: no new zones after 19:15Z. Flat.",
-  "news_blackout": [
-    {
-      "start": "2026-12-04T13:00:00Z",
-      "end": "2026-12-04T15:00:00Z",
-      "reason": "US NFP 13:30Z"
-    }
-  ],
+  "rationale": "Stand aside, Sun 20:56Z market closed (reopens 23:00Z). Fri closed 3786.31 at the high after NFP reversal day (range 3630.6-3789.8), back above D1 MA20 3746 but daily still LH/LL below MA50 3955/MA200 4337; H4 up (above MA50 3630) vs D1 down -> not aligned. No FOMC continuation (FOMC 9 Dec 19:00Z, ~97% hike priced). No Donchian long (20d high ~4148.5 far). Asia breakout only if clean after a sharp Friday squeeze. Flat. Bridge to Mon 05:30 IST check.",
+  "news_blackout": [],
   "kill_switch": false
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T20:56:51Z",
-  "valid_until": "2026-12-07T02:45:00Z",
+  "generated_at": "2026-12-06T23:51:19Z",
+  "valid_until": "2026-12-07T03:45:00Z",
   "symbol": "XAUUSD",
   "bias": "NONE",
   "entry_zone": {
@@ -15,7 +15,7 @@
   ],
   "confidence": 0,
   "max_risk_pct": 0.5,
-  "rationale": "Stand aside, Sun 20:56Z market closed (reopens 23:00Z). Fri closed 3786.31 at the high after NFP reversal day (range 3630.6-3789.8), back above D1 MA20 3746 but daily still LH/LL below MA50 3955/MA200 4337; H4 up (above MA50 3630) vs D1 down -> not aligned. No FOMC continuation (FOMC 9 Dec 19:00Z, ~97% hike priced). No Donchian long (20d high ~4148.5 far). Asia breakout only if clean after a sharp Friday squeeze. Flat. Bridge to Mon 05:30 IST check.",
+  "rationale": "Stand aside, Mon 23:50Z Asia open. Gapped up 3791.8 -> 3812 high (Fri close 3786.3 at high); D1 still LH/LL below MA50 3949/MA200 4330 (MA20 3730), H4 up -> not aligned. No FOMC continuation (FOMC 9 Dec 19:00Z, hike ~97% priced). No Donchian long (20d high ~4148). Asia range not complete until 08:00Z; no chase of the open pop. Flat. Bridge to 08:30 IST check.",
   "news_blackout": [],
   "kill_switch": false
 }

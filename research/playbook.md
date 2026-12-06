@@ -104,6 +104,7 @@ Until later reviews show the 2024–2026 Asia edge holding up — or clearly dyi
 - Close already extended > 50% of the Asia range through the level.
 - After 13:00 ET — no new Asia-breakout entries. 09:00 and 11:00 ET hours were the weak ones in the test; be pickier after the NY open. (Section 5 has its own 08:00–12:00 ET window and is not this rule.)
 - 15m can refine the entry but cannot justify a breakout the 1h has not closed.
+- Measure the 3× 1h ATR stop cap **at the 03:00 ET lock**, with the ATR at that moment — not earlier in the session. A quiet late-Asia drift shrinks the ATR and can push an earlier-acceptable range over the cap (weekly review 2026-12-05, Wed 2 Dec). An Asia range that sweeps both ends before the lock is not "clean".
 
 ---
 
@@ -287,6 +288,7 @@ Weekend study 2026-11-15 (full broker M1, 14 new ideas plus 12 exits, Holm-corre
   - Asia + D+4H with a chandelier exit.
   - Prior-session high/low first break at the NY open with D+4H.
   - Asia-session long drift (+0.03% a session, mostly 2024–2026).
+- Counter-daily-trend first breaks (2026-12-05 review): Wed 2 Dec NY sweep of PDH faded, Thu 3 Dec London-high close-break faded (gate saved a loser), Fri 4 Dec NFP up-break ran +$125 (gate missed a winner). Log each gated-off counter-trend first break as a shadow line with hypothetical R; revisit the daily gate only after ≥15 lines and only via a new pre-registered test. Do not loosen it on anecdotes.
 - Chase filter cost: log every half-range / 3× ATR chase-skip as a shadow paper line with hypothetical R (2026-11-28 review: 2 skips ≈ +0.9R missed vs ~2–3R saved by the blackout/first-break filters). Revisit only after ≥15 shadow lines.
 - A second “core trend” slot so a Donchian long can run beside the tactical book. Not adopted; would need an explicit risk-budget decision.
 

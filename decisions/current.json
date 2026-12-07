@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T20:55:16Z",
-  "valid_until": "2026-12-08T02:45:00Z",
+  "generated_at": "2026-12-07T23:49:14Z",
+  "valid_until": "2026-12-08T05:30:00Z",
   "symbol": "XAUUSD",
   "bias": "NONE",
   "entry_zone": {
@@ -15,7 +15,7 @@
   ],
   "confidence": 0,
   "max_risk_pct": 0.5,
-  "rationale": "Stand aside, Mon 20:53Z (15:53 ET) late NY. Price 3779 back inside London range 3754.55-3797.76 after post-window dip to 3747.4; D1 down (< MA50 3948/MA200 4329), H4 mixed (> MA50 3658, < MA200 3853) -> no aligned trend. No Donchian long (20d high 4148.5), FOMC continuation only after 9 Dec 19:00Z, Asia breakout to be judged in Asia session. Flat; carries through the 18:00 ET open and Tue Asia.",
+  "rationale": "Stand aside, Mon 23:50Z (18:50 ET) Tue Asia open. Reopen spiked 3795.3 then dropped to 3773.8, now 3778.6 inside Mon London range 3754.55-3797.76; D1 down (< MA50 3940/MA200 4322), H4 mixed (> MA50 3663, < MA200 3851) -> no aligned trend. No Donchian long (20d high ~4148), FOMC continuation only after 9 Dec 19:00Z; Asia range still forming, no clean breakout. Flat.",
   "news_blackout": [],
   "kill_switch": false
 }

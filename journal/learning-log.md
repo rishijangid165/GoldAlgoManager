@@ -310,3 +310,4 @@ Owner asked for a full-night research pass: gold behaviour from the start of ava
 - 2026-12-07 20:45 IST: NY 10:00 ET close 3783 rebounded from London low, inside range; D1 down/H4 mixed -> NONE kept.
 - 2026-12-07 21:42 IST: NY 11:00 ET close 3756.8 reversed to London low, no close-break; H4 mixed -> NONE kept.
 - 2026-12-07 22:43 IST: NY last close check — 11-12 ET bar wicked below London low 3754.55 but closed inside (3757.46); D1 down/H4 mixed, NONE. Lesson: right after a watchdog restart mtf_ro can return stale bars — check last bar time before deciding.
+- 2026-12-07 23:17 IST: post-NY — price broke below London low to 3747 only after the 12:00 ET window closed; D1 down/H4 mixed, NONE republished to 23:45Z, flat. Review: today's NONEs right — London-range edges whipsawed both ways (3789 spike then 3747) with no aligned trend. Lesson: terminal was dead at run start again — always check the watchdog restart before trusting data.

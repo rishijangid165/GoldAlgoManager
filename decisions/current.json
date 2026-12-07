@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T02:55:05Z",
-  "valid_until": "2026-12-07T06:45:00Z",
+  "generated_at": "2026-12-07T05:55:18Z",
+  "valid_until": "2026-12-07T09:45:00Z",
   "symbol": "XAUUSD",
   "bias": "NONE",
   "entry_zone": {
@@ -15,7 +15,7 @@
   ],
   "confidence": 0,
   "max_risk_pct": 0.5,
-  "rationale": "Stand aside, Mon 02:55Z Asia. Open pop to 3823 fully reversed to 3754.6 (now ~3768); D1 LH/LL below MA50 3948/MA200 4329 (MA20 3728), H4 up but rolling -> not aligned. No FOMC continuation (FOMC 9 Dec 19:00Z, hike ~97% priced). No Donchian long (20d high ~4148). Asia range incomplete until 08:00Z; no chasing the flush. Flat. Bridge to 11:30 IST check.",
+  "rationale": "Stand aside, Mon 05:55Z late Asia. Open pop 3823 fully reversed; price 3757 testing Asia low 3753.2 (Asia range 3753.2-3823.1, ~70 wide > 0.5 D1 ATR -> not clean). D1 LH/LL below MA50 3948/MA200 4329 (MA20 3727), H4 up but rolling (RSI 60, two red bars) -> not aligned. No FOMC continuation (9 Dec 19:00Z). No Donchian long (20d high 4148.5). London not open; no chasing. Flat. Bridge to next check.",
   "news_blackout": [],
   "kill_switch": false
 }

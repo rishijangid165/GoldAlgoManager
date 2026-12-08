@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T17:49:27Z",
-  "valid_until": "2026-12-09T00:00:00Z",
+  "generated_at": "2026-12-08T20:55:41Z",
+  "valid_until": "2026-12-09T02:30:00Z",
   "symbol": "XAUUSD",
   "bias": "NONE",
   "entry_zone": {
@@ -15,7 +15,7 @@
   ],
   "confidence": 0,
   "max_risk_pct": 0.5,
-  "rationale": "Stand aside, Tue 17:49Z (12:49 ET). NY probation window over: London 3765.60-3787.48 never close-broken (H1 closes 3769-3787); trend gate blocked anyway (D1 down < MA50 3940/MA200 4322, H4 mixed > MA50 3679 < MA200 3845). No Donchian long (20d high 4146.5, price 3772); FOMC continuation only after 9 Dec 19:00Z (+60m); no Asia setup yet. Flat. Valid to 00:00Z, next check 21:00Z.",
+  "rationale": "Stand aside, Tue 20:55Z (15:55 ET). Post-NY drift 3760-3772, price 3764.6 inside London 3765.6-3787.5 / today 3757.1-3801.5; D1 down (< MA50 3940/MA200 4322), H4 mixed, H1 below MA20/50. No Donchian long (20d high 4146.5); FOMC continuation only after 9 Dec 20:00Z; Asia range not formed. Flat. Valid to 02:30Z, next check 00:00Z.",
   "news_blackout": [],
   "kill_switch": false
 }

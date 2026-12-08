@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T09:55:46Z",
-  "valid_until": "2026-12-08T14:30:00Z",
+  "generated_at": "2026-12-08T13:01:29Z",
+  "valid_until": "2026-12-08T18:00:00Z",
   "symbol": "XAUUSD",
   "bias": "NONE",
   "entry_zone": {
@@ -15,7 +15,7 @@
   ],
   "confidence": 0,
   "max_risk_pct": 0.5,
-  "rationale": "Stand aside, Tue 10:00Z (05:00 ET) London AM. Price 3782 inside Asia range 3761.5-3795.3; London range so far 3772.1-3790.7, tight pre-FOMC compression (M15 ATR 7). D1 down (< MA50 3940/MA200 4322), H4 mixed (> MA50 3671, < MA200 3848) -> no aligned trend, NY probation break cannot qualify. No Donchian long (20d high ~4148), FOMC continuation only after 9 Dec 19:00Z; no clean Asia breakout. Flat.",
+  "rationale": "Stand aside, Tue 13:01Z (08:01 ET) London LOCKED 3765.60-3787.48 (03-08 ET, width 21.9, 1.4x H1 ATR 15.7); price 3775 inside, also inside Asia 3761.5-3795.3. D1 down (< MA50 3940/MA200 4322) but H4 mixed (> MA50 3675, < MA200 3846) -> NY London-break (probation) cannot qualify either way today; longs banned by D1, shorts need H4 down. No Donchian long (20d high 4146.5); FOMC continuation only after 9 Dec 19:00Z; no clean Asia breakout. Flat. Valid to 23:30 IST, before FOMC blackout 9 Dec 18:30Z.",
   "news_blackout": [],
   "kill_switch": false
 }

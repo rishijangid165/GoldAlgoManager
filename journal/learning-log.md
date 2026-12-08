@@ -324,3 +324,4 @@ Owner asked for a full-night research pass: gold behaviour from the start of ava
 - 2026-12-08 19:41 IST: NY 1st close — 13Z bar swept 3757 (below London/Asia lows) but closed 3769 inside London 3765.6-3787.5; no close-break, NONE kept (valid 18Z), flat. Lesson: pre-FOMC NY wicks through session lows without acceptance — close-only rule avoided a fake short.
 - 2026-12-08 20:46 IST: NY 14:00Z H1 wicked to 3801 above London high but closed 3786.6 inside range; no break, trend gate blocked anyway -> NONE. Lesson: mtf_ro can return stale history after reconnect; check last bar time and re-pull.
 - 2026-12-08 21:43 IST: 15:00Z H1 closed 3775.1 inside London range; NONE. Terminal auto-restarted 16:12Z, EA re-read decision cleanly.
+- 2026-12-08 22:45 IST NY close check: 16Z H1 closed 3769.48 inside London 3765.6-3787.5, trend gate blocked (D1 down/H4 mixed); NONE all NY session, flat. Lesson: call Wine C:\winpy\python.exe explicitly or mtf CSVs go stale.

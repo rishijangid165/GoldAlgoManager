@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T05:53:35Z",
-  "valid_until": "2026-12-08T09:30:00Z",
+  "generated_at": "2026-12-08T07:54:38Z",
+  "valid_until": "2026-12-08T12:30:00Z",
   "symbol": "XAUUSD",
   "bias": "NONE",
   "entry_zone": {
@@ -15,7 +15,7 @@
   ],
   "confidence": 0,
   "max_risk_pct": 0.5,
-  "rationale": "Stand aside, Tue 05:55Z (00:55 ET) late Asia. Asia range 3761.5-3795.3 (H1 6:00 server dip to 3766.3 held), price 3783.5 mid-range; inside Mon London range 3754.55-3797.76. D1 down (< MA50 3940/MA200 4322), H4 mixed (> MA50 3667, < MA200 3850) -> no aligned trend. No Donchian long (20d high ~4148), FOMC continuation only after 9 Dec 19:00Z; no clean Asia breakout. Flat.",
+  "rationale": "Stand aside, Tue 07:55Z (02:55 ET) London open. Asia range 3761.5-3795.3 held; price 3776.9 mid-range, inside Mon London range 3754.55-3797.76. D1 down (< MA50 3940/MA200 4322), H4 mixed (> MA50 3671, < MA200 3848) -> no aligned trend. No Donchian long (20d high ~4148), FOMC continuation only after 9 Dec 19:00Z; no clean Asia breakout. Flat.",
   "news_blackout": [],
   "kill_switch": false
 }

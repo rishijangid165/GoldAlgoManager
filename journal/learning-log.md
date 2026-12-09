@@ -338,3 +338,4 @@ Owner asked for a full-night research pass: gold behaviour from the start of ava
 - 2026-12-09 18:18 IST: London range locked 3750.07-3788.55; NONE published to 18:30Z for the NY window, flat. Review: 17:17 NONE correct — price chopped 3769-3778, no break. Lesson: FOMC-day London built a 38-pt range inside a 112 ATR day; the real move is likely post-19:00Z.
 - 2026-12-09 19:47 IST: NY 13Z H1 closed 3779.44 inside London range 3750.07-3788.55, D1/H4 not aligned -> NONE kept.
 - 2026-12-09 20:42 IST: NY 14Z H1 closed 3793.15 above London high 3788.55 but D1 down/H4 mixed -> no probation long, NONE kept; price ran to 3816.8 (would have been chased).
+- 2026-12-09 21:42 IST: 15Z H1 spiked to 3816.83 and closed 3798.97, now back ~3787 at the London high; the D1/H4 filter kept us out of a failing upside break. NONE kept.

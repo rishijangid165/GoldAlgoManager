@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T20:50:41Z",
-  "valid_until": "2026-12-10T02:30:00Z",
+  "generated_at": "2026-12-09T23:54:48Z",
+  "valid_until": "2026-12-10T05:30:00Z",
   "symbol": "XAUUSD",
   "bias": "NONE",
   "entry_zone": {
@@ -15,7 +15,7 @@
   ],
   "confidence": 0,
   "max_risk_pct": 0.5,
-  "rationale": "Stand aside, Wed 20:50Z (15:50 ET), post-FOMC. FOMC continuation checked: 14:00 ET bar O3785.73 H3796.98 L3717.86 C3791.00 vs 13:00 close 3785.92 -> long direction, but stop beyond 3717.86 + buffer (~0) fails the 3x 1h ATR cap -> skipped; no late entry (price 3831 after 15:00 ET open 3790.96, chase). No Donchian long (20d high 4066.94). D1 still < MA50 3934. Next: Asia session; CPI 13:30Z tomorrow, blackout 13:00-15:00Z. Flat. Valid to 02:30Z.",
+  "rationale": "Stand aside, Wed 23:55Z (18:55 ET), Asia open. Day opened 3816.12 (Wed closed 3850.19 at highs after FOMC hike whipsaw 3717.86->3852.18); now ~3829 in Asia. No Donchian long at 18:00 ET (20d high 4000.53). FOMC continuation entry window passed. Asia range forming, probation Asia breakout only if clean later. D1 < MA50 3927. CPI 13:30Z, blackout 13:00-15:00Z. Flat. Valid to 05:30Z.",
   "news_blackout": [
     {
       "start": "2026-12-10T13:00:00Z",

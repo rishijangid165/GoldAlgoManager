@@ -1,6 +1,6 @@
 {
-  "generated_at_ist": "2026-12-09 05:21:49 IST",
-  "generated_at_utc": "2026-12-08T23:51:49Z",
+  "generated_at_ist": "2026-12-09 08:17:53 IST",
+  "generated_at_utc": "2026-12-09T02:47:53Z",
   "timezone_label": "IST (Asia/Kolkata)",
   "account": {
     "server": "MetaQuotes-Demo",
@@ -22,11 +22,11 @@
     "first_ea_start_equity": 99977.46,
     "first_ea_start_equity_at_ist": "2026-11-13 05:50:05 IST",
     "last_terminal_sync_positions": 0,
-    "last_terminal_sync_ist": "2026-12-09 05:21:50 IST"
+    "last_terminal_sync_ist": "2026-12-09 08:17:55 IST"
   },
   "live_account": {
     "state": "live",
-    "pulled_at_ist": "2026-12-09 05:21:50 IST",
+    "pulled_at_ist": "2026-12-09 08:17:55 IST",
     "balance": 99673.93,
     "equity": 99673.93,
     "open_profit": 0.0,
@@ -508,10 +508,10 @@
       "backfill_closed": 9,
       "live_closed": 5
     },
-    "generated_utc": "2026-12-08T23:51Z",
-    "generated_ist": "2026-12-09 05:21 IST",
+    "generated_utc": "2026-12-09T02:47Z",
+    "generated_ist": "2026-12-09 08:17 IST",
     "data_source": "mt5_broker_live",
-    "last_completed_bar_ist": "2026-12-09 01:30 IST",
+    "last_completed_bar_ist": "2026-12-09 06:30 IST",
     "backfill_start_ist": "2026-10-16 09:30 IST",
     "live_start_ist": "2026-11-14 05:30 IST",
     "pending_signals": {},
@@ -526,7 +526,7 @@
       "equity": 99673.93,
       "margin": 0.0,
       "profit": 0.0,
-      "pulled_at_utc": "2026-12-08T23:51:48.374599+00:00"
+      "pulled_at_utc": "2026-12-09T02:47:52.856490+00:00"
     },
     "trades": [
       {
@@ -895,15 +895,15 @@
     "tp2": 0.0,
     "confidence": 0,
     "max_risk_pct": 0.5,
-    "generated_at_ist": "2026-12-09 05:18:39 IST",
-    "valid_until_ist": "2026-12-09 11:00 IST",
-    "valid_until_utc": "2026-12-09T05:30:00Z",
+    "generated_at_ist": "2026-12-09 08:17:28 IST",
+    "valid_until_ist": "2026-12-09 13:30 IST",
+    "valid_until_utc": "2026-12-09T08:00:00Z",
     "expired": false,
     "kill_switch": false,
     "in_news_blackout": false,
     "news_blackout": [],
     "next_blackout": null,
-    "rationale": "Stand aside, Tue 23:47Z (18:47 ET). New session opened 3742.9 (gap -19 below Tue close 3762.4, swept PDL 3747.4), now 3755.5; Asia forming 3742.9-3759.9, not locked until 08:00Z. D1 down (< MA50 3932/MA200 4315), H4 mixed, H1 below MA20/50. No Donchian long (20d high 4066.9); FOMC 19:00Z, continuation only after 20:00Z. Flat. Valid to 05:30Z.",
+    "rationale": "Stand aside, Wed 02:47Z (21:47 ET Tue). Asia selling: new day low 3736.5, now 3741 (below open 3742.9, swept Tue/Mon lows); Asia range forming 3736.5-3772.4, locks 08:00Z. D1 down (< MA50 3932/MA200 4315), H4 mixed, H1/M15 below MA20/50. No Donchian long (20d high 4066.9). FOMC 19:00Z today, continuation only after 20:00Z. Flat. Valid to 08:00Z.",
     "status": "flat",
     "source": "/workspace/gold-algo/decisions/current.json"
   },
@@ -912,7 +912,7 @@
   "ea": {
     "name": "GoldAIBridge",
     "chart": "XAUUSD M15",
-    "last_decision_read_ist": "2026-12-09 02:48:21 IST",
+    "last_decision_read_ist": "2026-12-09 05:26:22 IST",
     "last_decision_bias": "NONE"
   },
   "trades": [
@@ -993,10 +993,10 @@
       "sort": "2026-11-13T07:41:28+02:00"
     },
     {
-      "t": "2026-12-09 05:21 IST",
+      "t": "2026-12-09 08:17 IST",
       "label": "Last known balance",
       "equity": 100046.1,
-      "sort": "2026-12-09T05:21:49.370910+05:30"
+      "sort": "2026-12-09T08:17:53.989189+05:30"
     }
   ],
   "stats": {
@@ -1113,7 +1113,7 @@
     }
   ],
   "notes": [
-    "Balance and equity are live from MT5 (pulled 2026-12-09 05:21:50 IST).",
+    "Balance and equity are live from MT5 (pulled 2026-12-09 08:17:55 IST).",
     "All live money figures come from MT5 result files, the EA journal, and MQL5 logs. No live broker quote is shown unless a file has a fresh one.",
     "Today's P&L vs the $100,046.10 start-of-day reference is $0.00 because both closed demo trades settled before that reference was recorded. Their combined P&L is +46.15 (including swap), which is already inside the current balance."
   ],

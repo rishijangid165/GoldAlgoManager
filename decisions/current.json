@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T11:47:48Z",
-  "valid_until": "2026-12-09T13:45:00Z",
+  "generated_at": "2026-12-09T12:49:16Z",
+  "valid_until": "2026-12-09T18:30:00Z",
   "symbol": "XAUUSD",
   "bias": "NONE",
   "entry_zone": {
@@ -15,7 +15,7 @@
   ],
   "confidence": 0,
   "max_risk_pct": 0.5,
-  "rationale": "Stand aside, Wed 11:48Z (06:48 ET). Asia 3736.5-3784.5 swept both sides; London swept Asia/Tue London highs to 3788.6 and rejected, now 3774.4 inside range. D1 down (< MA50 3933/MA200 4315), H4 mixed (above MA20/50, below MA200 3838): NY London-break (probation) not aligned. No Donchian long (20d high 4066.9). FOMC 19:00Z, continuation only after 20:00Z. Flat. Valid to 13:45Z.",
+  "rationale": "Stand aside, Wed 12:49Z (07:49 ET). London range LOCKED 3750.07-3788.55 (07:00-12:45Z; high swept Asia/Tue London highs and rejected). Price 3774 mid-range. NY close-break (probation 0.25%) needs D1+H4 aligned: D1 down (< MA50 3933/MA200 4315), H4 mixed (> MA20 3759/MA50 3697, < MA200 3838) - not aligned. No Donchian long (20d high 4066.9). FOMC 19:00Z, blackout from 18:30Z, continuation only after 20:00Z. Flat. Valid to 18:30Z.",
   "news_blackout": [],
   "kill_switch": false
 }

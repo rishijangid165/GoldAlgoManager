@@ -1,6 +1,6 @@
 {
-  "generated_at_ist": "2026-12-09 23:19:01 IST",
-  "generated_at_utc": "2026-12-09T17:49:01Z",
+  "generated_at_ist": "2026-12-10 02:21:26 IST",
+  "generated_at_utc": "2026-12-09T20:51:26Z",
   "timezone_label": "IST (Asia/Kolkata)",
   "account": {
     "server": "MetaQuotes-Demo",
@@ -22,11 +22,11 @@
     "first_ea_start_equity": 99673.93,
     "first_ea_start_equity_at_ist": "2026-12-04 03:43:23 IST",
     "last_terminal_sync_positions": 0,
-    "last_terminal_sync_ist": "2026-12-09 23:19:03 IST"
+    "last_terminal_sync_ist": "2026-12-10 02:21:27 IST"
   },
   "live_account": {
     "state": "live",
-    "pulled_at_ist": "2026-12-09 23:19:03 IST",
+    "pulled_at_ist": "2026-12-10 02:21:27 IST",
     "balance": 99673.93,
     "equity": 99673.93,
     "open_profit": 0.0,
@@ -508,10 +508,10 @@
       "backfill_closed": 9,
       "live_closed": 5
     },
-    "generated_utc": "2026-12-09T17:48Z",
-    "generated_ist": "2026-12-09 23:18 IST",
+    "generated_utc": "2026-12-09T20:51Z",
+    "generated_ist": "2026-12-10 02:21 IST",
     "data_source": "mt5_broker_live",
-    "last_completed_bar_ist": "2026-12-09 21:30 IST",
+    "last_completed_bar_ist": "2026-12-10 00:30 IST",
     "backfill_start_ist": "2026-10-16 09:30 IST",
     "live_start_ist": "2026-11-14 05:30 IST",
     "pending_signals": {},
@@ -526,7 +526,7 @@
       "equity": 99673.93,
       "margin": 0.0,
       "profit": 0.0,
-      "pulled_at_utc": "2026-12-09T17:48:08.337993+00:00"
+      "pulled_at_utc": "2026-12-09T20:51:05.874749+00:00"
     },
     "trades": [
       {
@@ -895,29 +895,29 @@
     "tp2": 0.0,
     "confidence": 0,
     "max_risk_pct": 0.5,
-    "generated_at_ist": "2026-12-09 23:18:16 IST",
-    "valid_until_ist": "2026-12-10 03:00 IST",
-    "valid_until_utc": "2026-12-09T21:30:00Z",
+    "generated_at_ist": "2026-12-10 02:20:41 IST",
+    "valid_until_ist": "2026-12-10 08:00 IST",
+    "valid_until_utc": "2026-12-10T02:30:00Z",
     "expired": false,
     "kill_switch": false,
     "in_news_blackout": false,
     "news_blackout": [
       {
-        "start_ist": "2026-12-10 00:00:00 IST",
-        "end_ist": "2026-12-10 02:00:00 IST",
-        "start_utc": "2026-12-09T18:30:00Z",
-        "end_utc": "2026-12-09T20:30:00Z",
-        "reason": "FOMC rate decision + SEP 19:00Z"
+        "start_ist": "2026-12-10 18:30:00 IST",
+        "end_ist": "2026-12-10 20:30:00 IST",
+        "start_utc": "2026-12-10T13:00:00Z",
+        "end_utc": "2026-12-10T15:00:00Z",
+        "reason": "CPI (Nov) 13:30Z"
       }
     ],
     "next_blackout": {
-      "start_ist": "2026-12-10 00:00:00 IST",
-      "end_ist": "2026-12-10 02:00:00 IST",
-      "start_utc": "2026-12-09T18:30:00Z",
-      "end_utc": "2026-12-09T20:30:00Z",
-      "reason": "FOMC rate decision + SEP 19:00Z"
+      "start_ist": "2026-12-10 18:30:00 IST",
+      "end_ist": "2026-12-10 20:30:00 IST",
+      "start_utc": "2026-12-10T13:00:00Z",
+      "end_utc": "2026-12-10T15:00:00Z",
+      "reason": "CPI (Nov) 13:30Z"
     },
-    "rationale": "Stand aside, Wed 17:48Z (12:48 ET), pre-FOMC. NY probation window closed with no valid break (14Z close above London high 3788.55 but D1 down < MA50 3933/MA200 4315, H4 mixed > MA20 3767 < MA200 3837; 16Z spike to 3816.8 faded back inside). Price 3785 inside London range 3750.07-3788.55. No Donchian long (20d high far above). FOMC 19:00Z: blackout 18:30-20:30Z; continuation only at 20:00Z open in direction of 19Z close vs 18Z close, never a fade. Flat. Valid to 21:30Z.",
+    "rationale": "Stand aside, Wed 20:50Z (15:50 ET), post-FOMC. FOMC continuation checked: 14:00 ET bar O3785.73 H3796.98 L3717.86 C3791.00 vs 13:00 close 3785.92 -> long direction, but stop beyond 3717.86 + buffer (~0) fails the 3x 1h ATR cap -> skipped; no late entry (price 3831 after 15:00 ET open 3790.96, chase). No Donchian long (20d high 4066.94). D1 still < MA50 3934. Next: Asia session; CPI 13:30Z tomorrow, blackout 13:00-15:00Z. Flat. Valid to 02:30Z.",
     "status": "flat",
     "source": "/workspace/gold-algo/decisions/current.json"
   },
@@ -926,7 +926,7 @@
   "ea": {
     "name": "GoldAIBridge",
     "chart": "XAUUSD M15",
-    "last_decision_read_ist": "2026-12-09 23:03:45 IST",
+    "last_decision_read_ist": "2026-12-10 00:06:00 IST",
     "last_decision_bias": "NONE"
   },
   "trades": [
@@ -1007,10 +1007,10 @@
       "sort": "2026-11-13T07:41:28+02:00"
     },
     {
-      "t": "2026-12-09 23:19 IST",
+      "t": "2026-12-10 02:21 IST",
       "label": "Last known balance",
       "equity": 100046.1,
-      "sort": "2026-12-09T23:19:01.611820+05:30"
+      "sort": "2026-12-10T02:21:26.193948+05:30"
     }
   ],
   "stats": {
@@ -1127,7 +1127,7 @@
     }
   ],
   "notes": [
-    "Balance and equity are live from MT5 (pulled 2026-12-09 23:19:03 IST).",
+    "Balance and equity are live from MT5 (pulled 2026-12-10 02:21:27 IST).",
     "All live money figures come from MT5 result files, the EA journal, and MQL5 logs. No live broker quote is shown unless a file has a fresh one.",
     "Today's P&L vs the $100,046.10 start-of-day reference is $0.00 because both closed demo trades settled before that reference was recorded. Their combined P&L is +46.15 (including swap), which is already inside the current balance."
   ],

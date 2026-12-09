@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T23:48:39Z",
-  "valid_until": "2026-12-09T05:30:00Z",
+  "generated_at": "2026-12-09T02:47:28Z",
+  "valid_until": "2026-12-09T08:00:00Z",
   "symbol": "XAUUSD",
   "bias": "NONE",
   "entry_zone": {
@@ -15,7 +15,7 @@
   ],
   "confidence": 0,
   "max_risk_pct": 0.5,
-  "rationale": "Stand aside, Tue 23:47Z (18:47 ET). New session opened 3742.9 (gap -19 below Tue close 3762.4, swept PDL 3747.4), now 3755.5; Asia forming 3742.9-3759.9, not locked until 08:00Z. D1 down (< MA50 3932/MA200 4315), H4 mixed, H1 below MA20/50. No Donchian long (20d high 4066.9); FOMC 19:00Z, continuation only after 20:00Z. Flat. Valid to 05:30Z.",
+  "rationale": "Stand aside, Wed 02:47Z (21:47 ET Tue). Asia selling: new day low 3736.5, now 3741 (below open 3742.9, swept Tue/Mon lows); Asia range forming 3736.5-3772.4, locks 08:00Z. D1 down (< MA50 3932/MA200 4315), H4 mixed, H1/M15 below MA20/50. No Donchian long (20d high 4066.9). FOMC 19:00Z today, continuation only after 20:00Z. Flat. Valid to 08:00Z.",
   "news_blackout": [],
   "kill_switch": false
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T12:49:16Z",
-  "valid_until": "2026-12-09T18:30:00Z",
+  "generated_at": "2026-12-09T17:48:16Z",
+  "valid_until": "2026-12-09T21:30:00Z",
   "symbol": "XAUUSD",
   "bias": "NONE",
   "entry_zone": {
@@ -15,7 +15,13 @@
   ],
   "confidence": 0,
   "max_risk_pct": 0.5,
-  "rationale": "Stand aside, Wed 12:49Z (07:49 ET). London range LOCKED 3750.07-3788.55 (07:00-12:45Z; high swept Asia/Tue London highs and rejected). Price 3774 mid-range. NY close-break (probation 0.25%) needs D1+H4 aligned: D1 down (< MA50 3933/MA200 4315), H4 mixed (> MA20 3759/MA50 3697, < MA200 3838) - not aligned. No Donchian long (20d high 4066.9). FOMC 19:00Z, blackout from 18:30Z, continuation only after 20:00Z. Flat. Valid to 18:30Z.",
-  "news_blackout": [],
+  "rationale": "Stand aside, Wed 17:48Z (12:48 ET), pre-FOMC. NY probation window closed with no valid break (14Z close above London high 3788.55 but D1 down < MA50 3933/MA200 4315, H4 mixed > MA20 3767 < MA200 3837; 16Z spike to 3816.8 faded back inside). Price 3785 inside London range 3750.07-3788.55. No Donchian long (20d high far above). FOMC 19:00Z: blackout 18:30-20:30Z; continuation only at 20:00Z open in direction of 19Z close vs 18Z close, never a fade. Flat. Valid to 21:30Z.",
+  "news_blackout": [
+    {
+      "start": "2026-12-09T18:30:00Z",
+      "end": "2026-12-09T20:30:00Z",
+      "reason": "FOMC rate decision + SEP 19:00Z"
+    }
+  ],
   "kill_switch": false
 }

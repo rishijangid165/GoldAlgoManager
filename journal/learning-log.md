@@ -339,3 +339,4 @@ Owner asked for a full-night research pass: gold behaviour from the start of ava
 - 2026-12-09 19:47 IST: NY 13Z H1 closed 3779.44 inside London range 3750.07-3788.55, D1/H4 not aligned -> NONE kept.
 - 2026-12-09 20:42 IST: NY 14Z H1 closed 3793.15 above London high 3788.55 but D1 down/H4 mixed -> no probation long, NONE kept; price ran to 3816.8 (would have been chased).
 - 2026-12-09 21:42 IST: 15Z H1 spiked to 3816.83 and closed 3798.97, now back ~3787 at the London high; the D1/H4 filter kept us out of a failing upside break. NONE kept.
+- 2026-12-09 22:46 IST: NY 12:00 ET close back inside London range after failed 3816 spike; no probation (D1/H4 not aligned). NONE kept, flat.

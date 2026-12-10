@@ -1,6 +1,6 @@
 {
-  "generated_at_ist": "2026-12-10 21:41:43 IST",
-  "generated_at_utc": "2026-12-10T16:11:43Z",
+  "generated_at_ist": "2026-12-10 23:22:38 IST",
+  "generated_at_utc": "2026-12-10T17:52:38Z",
   "timezone_label": "IST (Asia/Kolkata)",
   "account": {
     "server": "MetaQuotes-Demo",
@@ -22,11 +22,11 @@
     "first_ea_start_equity": 99673.93,
     "first_ea_start_equity_at_ist": "2026-12-04 03:43:23 IST",
     "last_terminal_sync_positions": 0,
-    "last_terminal_sync_ist": "2026-12-10 21:41:44 IST"
+    "last_terminal_sync_ist": "2026-12-10 23:22:39 IST"
   },
   "live_account": {
     "state": "live",
-    "pulled_at_ist": "2026-12-10 21:41:44 IST",
+    "pulled_at_ist": "2026-12-10 23:22:39 IST",
     "balance": 99673.93,
     "equity": 99673.93,
     "open_profit": 0.0,
@@ -508,10 +508,10 @@
       "backfill_closed": 9,
       "live_closed": 5
     },
-    "generated_utc": "2026-12-10T16:11Z",
-    "generated_ist": "2026-12-10 21:41 IST",
+    "generated_utc": "2026-12-10T17:52Z",
+    "generated_ist": "2026-12-10 23:22 IST",
     "data_source": "mt5_broker_live",
-    "last_completed_bar_ist": "2026-12-10 20:30 IST",
+    "last_completed_bar_ist": "2026-12-10 21:30 IST",
     "backfill_start_ist": "2026-10-16 09:30 IST",
     "live_start_ist": "2026-11-14 05:30 IST",
     "pending_signals": {},
@@ -526,7 +526,7 @@
       "equity": 99673.93,
       "margin": 0.0,
       "profit": 0.0,
-      "pulled_at_utc": "2026-12-10T16:11:42.216576+00:00"
+      "pulled_at_utc": "2026-12-10T17:52:23.582477+00:00"
     },
     "trades": [
       {
@@ -895,23 +895,15 @@
     "tp2": 0.0,
     "confidence": 0,
     "max_risk_pct": 0.5,
-    "generated_at_ist": "2026-12-10 18:24:06 IST",
-    "valid_until_ist": "2026-12-11 00:00 IST",
-    "valid_until_utc": "2026-12-10T18:30:00Z",
+    "generated_at_ist": "2026-12-10 23:22:11 IST",
+    "valid_until_ist": "2026-12-11 05:00 IST",
+    "valid_until_utc": "2026-12-10T23:30:00Z",
     "expired": false,
     "kill_switch": false,
     "in_news_blackout": false,
-    "news_blackout": [
-      {
-        "start_ist": "2026-12-10 18:30:00 IST",
-        "end_ist": "2026-12-10 20:30:00 IST",
-        "start_utc": "2026-12-10T13:00:00Z",
-        "end_utc": "2026-12-10T15:00:00Z",
-        "reason": "CPI (Nov) 13:30Z"
-      }
-    ],
+    "news_blackout": [],
     "next_blackout": null,
-    "rationale": "Stand aside, Thu 12:55Z (07:55 ET), London close. London range LOCKED 3756.03-3791.05 (~5); Asia 3754.14-3842.90; price ~3779 mid-range. No Donchian long (20d high 4000.53); no FOMC window. NY London-break (probation 0.25%) needs a 1H close beyond the London range with D1+H4 trend agreement (D1 < MA50 3926 bearish, H4 above MA20 3774 / below MA200 3831 = mixed) - none yet; CPI 13:30Z blackout 13:00-15:00Z. Flat. Valid to 18:30Z.",
+    "rationale": "Stand aside, Thu 17:52Z (12:52 ET), NY window closed. Hot CPI sell-off: D1 bearish (below MA50 3925, lower highs from 4066.9), day low 3714.68 swept Dec-9 low 3717.86; price ~3723. London-range break (3756.03 low) came 11:00 ET but H4 mixed + chased >half range -> skipped. No Donchian long (20d high 4000.53), no FOMC window. Asia-range (4) only if clean. Flat. Valid to 23:30Z.",
     "status": "flat",
     "source": "/workspace/gold-algo/decisions/current.json"
   },
@@ -1001,10 +993,10 @@
       "sort": "2026-11-13T07:41:28+02:00"
     },
     {
-      "t": "2026-12-10 21:41 IST",
+      "t": "2026-12-10 23:22 IST",
       "label": "Last known balance",
       "equity": 100046.1,
-      "sort": "2026-12-10T21:41:43.290495+05:30"
+      "sort": "2026-12-10T23:22:38.604557+05:30"
     }
   ],
   "stats": {
@@ -1121,7 +1113,7 @@
     }
   ],
   "notes": [
-    "Balance and equity are live from MT5 (pulled 2026-12-10 21:41:44 IST).",
+    "Balance and equity are live from MT5 (pulled 2026-12-10 23:22:39 IST).",
     "All live money figures come from MT5 result files, the EA journal, and MQL5 logs. No live broker quote is shown unless a file has a fresh one.",
     "Today's P&L vs the $100,046.10 start-of-day reference is $0.00 because both closed demo trades settled before that reference was recorded. Their combined P&L is +46.15 (including swap), which is already inside the current balance."
   ],

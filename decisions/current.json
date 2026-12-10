@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-10T02:50:36Z",
-  "valid_until": "2026-12-10T08:30:00Z",
+  "generated_at": "2026-12-10T07:52:17Z",
+  "valid_until": "2026-12-10T13:00:00Z",
   "symbol": "XAUUSD",
   "bias": "NONE",
   "entry_zone": {
@@ -15,7 +15,7 @@
   ],
   "confidence": 0,
   "max_risk_pct": 0.5,
-  "rationale": "Stand aside, Thu 02:50Z (21:50 ET), Asia. Post-FOMC gap-fill sell-off: Asia high 3842.90, low 3754.14 (01:00Z H1 -55), now ~3773. No Donchian long (20d high 4000.53). FOMC window passed. Asia range locks 08:00Z; probation Asia/London setups only if clean. D1 < MA50 3926. CPI 13:30Z, blackout 13:00-15:00Z. Flat. Valid to 08:30Z.",
+  "rationale": "Stand aside, Thu 07:52Z (02:52 ET), late Asia. Asia range 3754.14-3842.90 (~$89, near 3x H1 ATR 34 cap) locks 08:00Z; price ~3772 mid-range below H1 MA20 3790. No break, no setup. No Donchian long (20d high 4000.53). D1 < MA50 3926, H4 mixed. NY London-break window blocked by CPI 13:30Z blackout 13:00-15:00Z. Flat. Valid to 13:00Z.",
   "news_blackout": [
     {
       "start": "2026-12-10T13:00:00Z",

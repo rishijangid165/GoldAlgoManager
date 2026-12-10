@@ -354,3 +354,4 @@ Owner asked for a full-night research pass: gold behaviour from the start of ava
 - 2026-12-10 19:47 IST: CPI 1H bar spiked to 3830.99 then closed 3783.39 back inside the London range — classic news wick rejection, no close-break, inside blackout anyway; NONE unchanged (valid to 18:30Z), flat.
 - 2026-12-10 20:37 IST: Post-CPI 1H closed 3766.19 inside the London range; price now testing the London low 3756 — the first break is still open for the 16:00Z close if D1/H4 agree; NONE unchanged, flat.
 - 2026-12-10 21:41 IST: Day's first London-range close-break came short (15:00Z close 3735.58 vs low 3756.03), but H4 was mixed (above MA50, below MA200) and the close had run 20 past the low (> half range), so it was skipped twice over; price snapped back to 3754 next bar. NONE, flat.
+- 2026-12-10 22:46 IST: NY window closed flat; London range broke short at 11:00 ET but H4 mixed + chase >half range -> correctly skipped; price 3730 (London low 3756). NONE kept.

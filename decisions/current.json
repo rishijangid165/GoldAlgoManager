@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-10T23:50:42Z",
-  "valid_until": "2026-12-11T04:30:00Z",
+  "generated_at": "2026-12-11T02:55:50Z",
+  "valid_until": "2026-12-11T08:30:00Z",
   "symbol": "XAUUSD",
   "bias": "NONE",
   "entry_zone": {
@@ -15,7 +15,7 @@
   ],
   "confidence": 0,
   "max_risk_pct": 0.5,
-  "rationale": "Stand aside, Thu 23:52Z (18:52 ET, Fri Asia). Post-CPI sell-off extended: Fri Asia gapped 3693->3678.6 and fell to 3666.4, below D1 MA20 3688.5; H4 bearish below MA50 3715; H1 RSI 26, M15 RSI 21 (stretched). No FOMC window, no Donchian long (20d high 4000.53), NY window not open, Asia range still forming - no clean (4). Shorting here = chasing. Flat. Valid to 04:30Z.",
+  "rationale": "Stand aside, Fri 02:56Z (21:56 ET Thu, Fri Asia). CPI sell-off 4th leg: Asia extended to 3646.0, well below D1 MA20 3687.6; H4 bearish below MA50 3715.6; H1 RSI 25, M15 RSI 29.5 (stretched). No FOMC window, no Donchian long (20d high 4000.53), NY window not open, Asia range locks 08:00Z - no clean (4) yet. Shorting here = chasing. Flat. Valid to 08:30Z.",
   "news_blackout": [],
   "kill_switch": false
 }

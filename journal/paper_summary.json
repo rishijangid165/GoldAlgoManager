@@ -275,16 +275,14 @@
     "backfill_closed": 9,
     "live_closed": 5
   },
-  "generated_utc": "2026-12-11T16:14Z",
-  "generated_ist": "2026-12-11 21:44 IST",
+  "generated_utc": "2026-12-11T17:09Z",
+  "generated_ist": "2026-12-11 22:39 IST",
   "data_source": "mt5_broker_live",
-  "last_completed_bar_ist": "2026-12-11 20:30 IST",
+  "last_completed_bar_ist": "2026-12-11 21:30 IST",
   "backfill_start_ist": "2026-10-16 09:30 IST",
   "live_start_ist": "2026-11-14 05:30 IST",
   "pending_signals": {},
-  "new_rows_this_run": [
-    "ny_lon_brk_d4h|2026-12-11T15:00Z|SELL"
-  ],
+  "new_rows_this_run": [],
   "closed_this_run": [],
   "note": "Paper only. Each setup is its own one-trade book, so books can overlap (live trading allows one trade total). Rows with mode=backfill were reconstructed from broker history on 2026-11-14, not logged in real time.",
   "mt5_account": {
@@ -292,9 +290,9 @@
     "trade_mode": 0,
     "currency": "USD",
     "balance": 99673.93,
-    "equity": 99620.28,
+    "equity": 99557.08,
     "margin": 184.7,
-    "profit": -53.65,
-    "pulled_at_utc": "2026-12-11T16:14:14.450306+00:00"
+    "profit": -116.85,
+    "pulled_at_utc": "2026-12-11T17:09:35.743726+00:00"
   }
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T09:57:26Z",
-  "valid_until": "2026-12-11T15:30:00Z",
+  "generated_at": "2026-12-11T13:01:48Z",
+  "valid_until": "2026-12-11T17:00:00Z",
   "symbol": "XAUUSD",
   "bias": "NONE",
   "entry_zone": {
@@ -15,7 +15,7 @@
   ],
   "confidence": 0,
   "max_risk_pct": 0.5,
-  "rationale": "Stand aside, Fri 10:00Z (04:55 ET, London). Asia range locked 3641.39-3702.59 (width 61.2). First post-lock 1H (03:00-04:00 ET) closed 3712.76 above the Asia high, but an upside Asia break (probation) fights D1 (below MA50 3916, LH/LL) and H4 LH/LL; far-side stop below 3641.39 is ~75 pts vs 3x H1 ATR at lock 65.7, so skip. Price now ~3728, above H4 MA50 3718 but no short: no 1H close below 3641.39. No FOMC window, no Donchian long (20d high 3923). NY London-range break (probation) window opens 08:00 ET. No high-impact US data today. Flat. Valid to 15:30Z.",
+  "rationale": "Stand aside, Fri 13:02Z (08:02 ET, NY open). London range locked 3699.52-3740.05 (width 40.53, 03:00-08:00 ET). Price ~3711 inside the range; no NY 1H close outside it yet. D1 down (below MA50 3916 / MA200 4301, LH/LL). H4 now back below MA50 3720 and MA200 3822, so D+4H is aligned bearish: a NY London-range break (probation) would be short-only on a first 1H close below 3699.52, skip if the close runs more than half the range (20.3) past it; stop beyond 3740.05. No long: daily is down. Asia upside break already skipped earlier; no FOMC; no Donchian long (20d high 3923). No high-impact US data today. Flat. Valid to 17:00Z to cover the NY window.",
   "news_blackout": [],
   "kill_switch": false
 }

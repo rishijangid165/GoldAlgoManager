@@ -1,6 +1,6 @@
 {
-  "generated_at_ist": "2026-12-11 20:56:31 IST",
-  "generated_at_utc": "2026-12-11T15:26:31Z",
+  "generated_at_ist": "2026-12-11 21:44:15 IST",
+  "generated_at_utc": "2026-12-11T16:14:15Z",
   "timezone_label": "IST (Asia/Kolkata)",
   "account": {
     "server": "MetaQuotes-Demo",
@@ -22,14 +22,14 @@
     "first_ea_start_equity": 99673.93,
     "first_ea_start_equity_at_ist": "2026-12-07 03:47:59 IST",
     "last_terminal_sync_positions": 1,
-    "last_terminal_sync_ist": "2026-12-11 20:56:32 IST"
+    "last_terminal_sync_ist": "2026-12-11 21:44:17 IST"
   },
   "live_account": {
     "state": "live",
-    "pulled_at_ist": "2026-12-11 20:56:32 IST",
+    "pulled_at_ist": "2026-12-11 21:44:17 IST",
     "balance": 99673.93,
-    "equity": 99673.48,
-    "open_profit": -0.45,
+    "equity": 99620.08,
+    "open_profit": -53.85,
     "positions": 1,
     "demo": true
   },
@@ -255,7 +255,7 @@
         "label": "NY London-range break (D+4H)",
         "all": {
           "closed": 9,
-          "open": 0,
+          "open": 1,
           "wins": 4,
           "win_rate_pct": 44.4,
           "avg_r": 0.248,
@@ -273,7 +273,7 @@
         },
         "live": {
           "closed": 4,
-          "open": 0,
+          "open": 1,
           "wins": 1,
           "win_rate_pct": 25.0,
           "avg_r": -0.091,
@@ -518,7 +518,7 @@
     ],
     "total": {
       "closed": 14,
-      "open": 0,
+      "open": 1,
       "wins": 4,
       "win_rate_pct": 28.6,
       "avg_r": -0.2,
@@ -526,21 +526,16 @@
       "backfill_closed": 9,
       "live_closed": 5
     },
-    "generated_utc": "2026-12-11T15:26Z",
-    "generated_ist": "2026-12-11 20:56 IST",
+    "generated_utc": "2026-12-11T16:14Z",
+    "generated_ist": "2026-12-11 21:44 IST",
     "data_source": "mt5_broker_live",
-    "last_completed_bar_ist": "2026-12-11 19:30 IST",
+    "last_completed_bar_ist": "2026-12-11 20:30 IST",
     "backfill_start_ist": "2026-10-16 09:30 IST",
     "live_start_ist": "2026-11-14 05:30 IST",
-    "pending_signals": {
-      "ny_lon_brk_d4h": {
-        "direction": "SELL",
-        "sl": 3743.68,
-        "signal_bar_et": "2026-12-11 09:00:00-05:00",
-        "enter_at": "next 1h open"
-      }
-    },
-    "new_rows_this_run": [],
+    "pending_signals": {},
+    "new_rows_this_run": [
+      "ny_lon_brk_d4h|2026-12-11T15:00Z|SELL"
+    ],
     "closed_this_run": [],
     "note": "Paper only. Each setup is its own one-trade book, so books can overlap (live trading allows one trade total). Rows with mode=backfill were reconstructed from broker history on 2026-11-14, not logged in real time.",
     "mt5_account": {
@@ -548,10 +543,10 @@
       "trade_mode": 0,
       "currency": "USD",
       "balance": 99673.93,
-      "equity": 99676.73,
+      "equity": 99620.28,
       "margin": 184.7,
-      "profit": 2.8,
-      "pulled_at_utc": "2026-12-11T15:26:29.846385+00:00"
+      "profit": -53.65,
+      "pulled_at_utc": "2026-12-11T16:14:14.450306+00:00"
     },
     "trades": [
       {
@@ -903,6 +898,31 @@
         "data_source": "mt5_broker_live",
         "first_logged_utc": "2026-11-25T15:16Z",
         "updated_utc": "2026-11-25T20:55Z"
+      },
+      {
+        "trade_id": "ny_lon_brk_d4h|2026-12-11T15:00Z|SELL",
+        "mode": "live",
+        "setup": "ny_lon_brk_d4h",
+        "setup_label": "NY London-range break (D+4H)",
+        "direction": "SELL",
+        "entry_time_utc": "2026-12-11 15:00Z",
+        "entry_time_ist": "2026-12-11 20:30 IST",
+        "entry": "3688.44",
+        "sl": "3743.68",
+        "tp1_1p5r": "3605.57",
+        "tp2_3r": "3522.71",
+        "risk_per_oz": "55.24",
+        "status": "OPEN",
+        "exit_time_utc": "",
+        "exit_time_ist": "",
+        "exit_reason": "",
+        "tp1_hit": "False",
+        "result": "OPEN",
+        "r": "",
+        "mark_r": "-0.097",
+        "data_source": "mt5_broker_live",
+        "first_logged_utc": "2026-12-11T16:14Z",
+        "updated_utc": "2026-12-11T16:14Z"
       }
     ]
   },
@@ -1052,10 +1072,10 @@
       "sort": "2026-11-13T07:41:28+02:00"
     },
     {
-      "t": "2026-12-11 20:56 IST",
+      "t": "2026-12-11 21:44 IST",
       "label": "Last known balance",
       "equity": 100046.1,
-      "sort": "2026-12-11T20:56:31.111318+05:30"
+      "sort": "2026-12-11T21:44:15.867416+05:30"
     }
   ],
   "stats": {
@@ -1172,7 +1192,7 @@
     }
   ],
   "notes": [
-    "Balance and equity are live from MT5 (pulled 2026-12-11 20:56:32 IST).",
+    "Balance and equity are live from MT5 (pulled 2026-12-11 21:44:17 IST).",
     "All live money figures come from MT5 result files, the EA journal, and MQL5 logs. No live broker quote is shown unless a file has a fresh one.",
     "Today's P&L vs the $100,046.10 start-of-day reference is $0.00 because both closed demo trades settled before that reference was recorded. Their combined P&L is +46.15 (including swap), which is already inside the current balance."
   ],

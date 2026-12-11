@@ -1,6 +1,6 @@
 {
-  "generated_at_ist": "2026-12-11 19:39:46 IST",
-  "generated_at_utc": "2026-12-11T14:09:46Z",
+  "generated_at_ist": "2026-12-11 20:56:31 IST",
+  "generated_at_utc": "2026-12-11T15:26:31Z",
   "timezone_label": "IST (Asia/Kolkata)",
   "account": {
     "server": "MetaQuotes-Demo",
@@ -8,7 +8,7 @@
     "mode": "demo",
     "symbol": "XAUUSD",
     "balance": 99673.93,
-    "equity": 99673.93,
+    "equity": null,
     "balance_display": "$99,673.93",
     "start_of_day_balance": 99673.93,
     "start_of_day_balance_display": "$99,673.93",
@@ -21,25 +21,43 @@
     "starting_capital": 100000.0,
     "first_ea_start_equity": 99673.93,
     "first_ea_start_equity_at_ist": "2026-12-07 03:47:59 IST",
-    "last_terminal_sync_positions": 0,
-    "last_terminal_sync_ist": "2026-12-11 19:39:47 IST"
+    "last_terminal_sync_positions": 1,
+    "last_terminal_sync_ist": "2026-12-11 20:56:32 IST"
   },
   "live_account": {
     "state": "live",
-    "pulled_at_ist": "2026-12-11 19:39:47 IST",
+    "pulled_at_ist": "2026-12-11 20:56:32 IST",
     "balance": 99673.93,
-    "equity": 99673.93,
-    "open_profit": 0.0,
-    "positions": 0,
+    "equity": 99673.48,
+    "open_profit": -0.45,
+    "positions": 1,
     "demo": true
   },
   "books": {
     "source": "MT5 history_deals_get / history_orders_get (read-only snapshot)",
     "system": {
-      "trades": [],
+      "trades": [
+        {
+          "position_id": "11855607697",
+          "side": "SELL",
+          "lots": 0.05,
+          "entry": 3693.99,
+          "sl": 3743.4,
+          "exit": null,
+          "pnl": null,
+          "pnl_display": "open",
+          "r": null,
+          "r_display": "n/a",
+          "open_time_ist": "2026-12-11 20:55 IST",
+          "close_time_ist": null,
+          "comment": "GoldAI|SELL",
+          "magic": 26011301,
+          "status": "open"
+        }
+      ],
       "stats": {
         "closed": 0,
-        "open": 0,
+        "open": 1,
         "wins": 0,
         "win_rate_pct": null,
         "net_pnl": 0,
@@ -508,13 +526,20 @@
       "backfill_closed": 9,
       "live_closed": 5
     },
-    "generated_utc": "2026-12-11T14:09Z",
-    "generated_ist": "2026-12-11 19:39 IST",
+    "generated_utc": "2026-12-11T15:26Z",
+    "generated_ist": "2026-12-11 20:56 IST",
     "data_source": "mt5_broker_live",
-    "last_completed_bar_ist": "2026-12-11 18:30 IST",
+    "last_completed_bar_ist": "2026-12-11 19:30 IST",
     "backfill_start_ist": "2026-10-16 09:30 IST",
     "live_start_ist": "2026-11-14 05:30 IST",
-    "pending_signals": {},
+    "pending_signals": {
+      "ny_lon_brk_d4h": {
+        "direction": "SELL",
+        "sl": 3743.68,
+        "signal_bar_et": "2026-12-11 09:00:00-05:00",
+        "enter_at": "next 1h open"
+      }
+    },
     "new_rows_this_run": [],
     "closed_this_run": [],
     "note": "Paper only. Each setup is its own one-trade book, so books can overlap (live trading allows one trade total). Rows with mode=backfill were reconstructed from broker history on 2026-11-14, not logged in real time.",
@@ -523,10 +548,10 @@
       "trade_mode": 0,
       "currency": "USD",
       "balance": 99673.93,
-      "equity": 99673.93,
-      "margin": 0.0,
-      "profit": 0.0,
-      "pulled_at_utc": "2026-12-11T14:09:45.051623+00:00"
+      "equity": 99676.73,
+      "margin": 184.7,
+      "profit": 2.8,
+      "pulled_at_utc": "2026-12-11T15:26:29.846385+00:00"
     },
     "trades": [
       {
@@ -882,38 +907,51 @@
     ]
   },
   "decision": {
-    "bias": "NONE",
+    "bias": "SELL",
     "symbol": "XAUUSD",
-    "entry_zone_low": 0.0,
-    "entry_zone_high": 0.0,
-    "stop_loss": 0.0,
+    "entry_zone_low": 3686.0,
+    "entry_zone_high": 3697.5,
+    "stop_loss": 3743.4,
     "take_profits": [
-      0.0,
-      0.0
+      3599.0,
+      3534.0
     ],
-    "tp1": 0.0,
-    "tp2": 0.0,
-    "confidence": 0,
-    "max_risk_pct": 0.5,
-    "generated_at_ist": "2026-12-11 18:31:48 IST",
-    "valid_until_ist": "2026-12-11 22:30 IST",
-    "valid_until_utc": "2026-12-11T17:00:00Z",
+    "tp1": 3599.0,
+    "tp2": 3534.0,
+    "confidence": 60,
+    "max_risk_pct": 0.25,
+    "generated_at_ist": "2026-12-11 20:42:39 IST",
+    "valid_until_ist": "2026-12-11 22:25 IST",
+    "valid_until_utc": "2026-12-11T16:55:00Z",
     "expired": false,
     "kill_switch": false,
     "in_news_blackout": false,
     "news_blackout": [],
     "next_blackout": null,
-    "rationale": "Stand aside, Fri 13:02Z (08:02 ET, NY open). London range locked 3699.52-3740.05 (width 40.53, 03:00-08:00 ET). Price ~3711 inside the range; no NY 1H close outside it yet. D1 down (below MA50 3916 / MA200 4301, LH/LL). H4 now back below MA50 3720 and MA200 3822, so D+4H is aligned bearish: a NY London-range break (probation) would be short-only on a first 1H close below 3699.52, skip if the close runs more than half the range (20.3) past it; stop beyond 3740.05. No long: daily is down. Asia upside break already skipped earlier; no FOMC; no Donchian long (20d high 3923). No high-impact US data today. Flat. Valid to 17:00Z to cover the NY window.",
-    "status": "flat",
+    "rationale": "SELL probation 0.25%. Fri 15:12Z (10:12 ET). Setup 3 NY London-range break: first NY 1H (09:00-10:00 ET) closed 3688.53 below locked London low 3699.52 (range 3699.52-3740.05, width 40.53). Close is 10.99 past the level, inside the half-range no-chase limit 20.27 (floor 3679.25). D1 down (below MA50 3915/MA200 4301, LH/LL) and last closed H4 3719.90 below MA50 3720.2 and MA200 3821.7, so D+4H aligned bearish. Price ~3691 still below 3699.52, not chased. SL 3743.40 beyond London high 3740.05 + 0.15x H1 ATR 22.15. TP1 3599 is >=1.5R even from the zone low 3686; TP2 3534 ~3R. EA takes 50% at +1R and moves rest to breakeven. No high-impact US data today. Flat before this. Valid to 16:55Z, before 12:00 ET.",
+    "status": "in_trade",
     "source": "/workspace/gold-algo/decisions/current.json"
   },
-  "open_position": null,
-  "position_status": "flat",
+  "open_position": {
+    "ticket": "11855607697",
+    "symbol": "XAUUSD",
+    "side": "SELL",
+    "lots": 0.05,
+    "entry": 3694.05,
+    "sl": 3743.4,
+    "tp1": 3599.0,
+    "tp2": 3534.0,
+    "open_time_ist": "2026-12-11 20:55:33 IST",
+    "open_time_utc": "2026-12-11T15:25:33Z",
+    "comment": "market entry inside zone",
+    "source": "GoldAI_journal.csv"
+  },
+  "position_status": "open",
   "ea": {
     "name": "GoldAIBridge",
     "chart": "XAUUSD M15",
-    "last_decision_read_ist": "2026-12-11 19:07:37 IST",
-    "last_decision_bias": "NONE"
+    "last_decision_read_ist": "2026-12-11 20:55:32 IST",
+    "last_decision_bias": "SELL"
   },
   "trades": [
     {
@@ -969,6 +1007,27 @@
       "close_dt": "2026-11-13T07:41:28+02:00",
       "pnl_display": "+68.64",
       "r_display": "+0.14R"
+    },
+    {
+      "ticket": "11855607697",
+      "symbol": "XAUUSD",
+      "side": "SELL",
+      "lots": 0.05,
+      "entry": 3694.05,
+      "sl": 3743.4,
+      "tp": 3599.0,
+      "tp2": 3534.0,
+      "open_time_utc": "2026-12-11T15:25:33Z",
+      "comment": "market entry inside zone",
+      "reason": "EA entry",
+      "open_time_ist": "2026-12-11 20:55:33 IST",
+      "close_time_ist": null,
+      "risk_money": 246.75,
+      "source": "GoldAI_journal.csv",
+      "open_dt": "2026-12-11T15:25:33+00:00",
+      "close_dt": null,
+      "pnl_display": null,
+      "r_display": null
     }
   ],
   "equity_curve": [
@@ -993,10 +1052,10 @@
       "sort": "2026-11-13T07:41:28+02:00"
     },
     {
-      "t": "2026-12-11 19:39 IST",
+      "t": "2026-12-11 20:56 IST",
       "label": "Last known balance",
       "equity": 100046.1,
-      "sort": "2026-12-11T19:39:46.488023+05:30"
+      "sort": "2026-12-11T20:56:31.111318+05:30"
     }
   ],
   "stats": {
@@ -1004,7 +1063,7 @@
     "wins": 1,
     "losses": 1,
     "scratches": 0,
-    "open": 0,
+    "open": 1,
     "win_rate_pct": 50.0,
     "net_pnl": 46.15,
     "net_pnl_display": "+46.15",
@@ -1113,7 +1172,7 @@
     }
   ],
   "notes": [
-    "Balance and equity are live from MT5 (pulled 2026-12-11 19:39:47 IST).",
+    "Balance and equity are live from MT5 (pulled 2026-12-11 20:56:32 IST).",
     "All live money figures come from MT5 result files, the EA journal, and MQL5 logs. No live broker quote is shown unless a file has a fresh one.",
     "Today's P&L vs the $100,046.10 start-of-day reference is $0.00 because both closed demo trades settled before that reference was recorded. Their combined P&L is +46.15 (including swap), which is already inside the current balance."
   ],

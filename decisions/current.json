@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T13:01:48Z",
-  "valid_until": "2026-12-11T17:00:00Z",
+  "generated_at": "2026-12-11T15:12:39Z",
+  "valid_until": "2026-12-11T16:55:00Z",
   "symbol": "XAUUSD",
-  "bias": "NONE",
+  "bias": "SELL",
   "entry_zone": {
-    "low": 0.0,
-    "high": 0.0
+    "low": 3686.0,
+    "high": 3697.5
   },
-  "stop_loss": 0.0,
+  "stop_loss": 3743.4,
   "take_profits": [
-    0.0,
-    0.0
+    3599.0,
+    3534.0
   ],
-  "confidence": 0,
-  "max_risk_pct": 0.5,
-  "rationale": "Stand aside, Fri 13:02Z (08:02 ET, NY open). London range locked 3699.52-3740.05 (width 40.53, 03:00-08:00 ET). Price ~3711 inside the range; no NY 1H close outside it yet. D1 down (below MA50 3916 / MA200 4301, LH/LL). H4 now back below MA50 3720 and MA200 3822, so D+4H is aligned bearish: a NY London-range break (probation) would be short-only on a first 1H close below 3699.52, skip if the close runs more than half the range (20.3) past it; stop beyond 3740.05. No long: daily is down. Asia upside break already skipped earlier; no FOMC; no Donchian long (20d high 3923). No high-impact US data today. Flat. Valid to 17:00Z to cover the NY window.",
+  "confidence": 60,
+  "max_risk_pct": 0.25,
+  "rationale": "SELL probation 0.25%. Fri 15:12Z (10:12 ET). Setup 3 NY London-range break: first NY 1H (09:00-10:00 ET) closed 3688.53 below locked London low 3699.52 (range 3699.52-3740.05, width 40.53). Close is 10.99 past the level, inside the half-range no-chase limit 20.27 (floor 3679.25). D1 down (below MA50 3915/MA200 4301, LH/LL) and last closed H4 3719.90 below MA50 3720.2 and MA200 3821.7, so D+4H aligned bearish. Price ~3691 still below 3699.52, not chased. SL 3743.40 beyond London high 3740.05 + 0.15x H1 ATR 22.15. TP1 3599 is >=1.5R even from the zone low 3686; TP2 3534 ~3R. EA takes 50% at +1R and moves rest to breakeven. No high-impact US data today. Flat before this. Valid to 16:55Z, before 12:00 ET.",
   "news_blackout": [],
   "kill_switch": false
 }

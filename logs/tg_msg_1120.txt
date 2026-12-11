@@ -1,0 +1,7 @@
+Gold EA alert (11:20 IST check, Fri 11 Dec)
+
+MT5 terminal 11:17 IST par watchdog ne restart kiya. GoldAIBridge v1.05 wapas attach hai aur Telegram alerts HTTP 200 hain, lekin restart ke baad EA ne decision file ek baar bhi load nahi ki: 05:47Z HTTP 404, 05:52Z parse fail, 05:57Z 403, 06:02Z 404, 06:07Z parse fail. Box se raw GitHub URL 200 aur valid JSON de raha hai, aur chart inputs sahi URL par hain. Pehle ke restarts mein EA ~1 second mein decision load kar leta tha.
+
+Abhi risk nahi: decision NONE hai, account flat hai (balance 99,673.93), koi setup miss nahi hua. Bina loaded decision ke EA naye trades nahi kholta, to London/Asia-lock (13:30 IST) se pehle ye theek hona chahiye. Main agle checks mein watch karunga.
+
+Market: bias NONE. Fri Asia mein sell-off 3641-3658 base mein ruk gaya, H1 RSI ~27. Koi playbook setup nahi. Current NONE 14:00 IST tak valid hai.

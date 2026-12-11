@@ -1,6 +1,6 @@
 {
-  "generated_at_ist": "2026-12-11 08:26:03 IST",
-  "generated_at_utc": "2026-12-11T02:56:03Z",
+  "generated_at_ist": "2026-12-11 11:33:16 IST",
+  "generated_at_utc": "2026-12-11T06:03:16Z",
   "timezone_label": "IST (Asia/Kolkata)",
   "account": {
     "server": "MetaQuotes-Demo",
@@ -20,13 +20,13 @@
     "total_pnl_vs_100k_display": "-326.07",
     "starting_capital": 100000.0,
     "first_ea_start_equity": 99673.93,
-    "first_ea_start_equity_at_ist": "2026-12-04 03:43:23 IST",
+    "first_ea_start_equity_at_ist": "2026-12-07 03:47:59 IST",
     "last_terminal_sync_positions": 0,
-    "last_terminal_sync_ist": "2026-12-11 08:26:04 IST"
+    "last_terminal_sync_ist": "2026-12-11 11:33:17 IST"
   },
   "live_account": {
     "state": "live",
-    "pulled_at_ist": "2026-12-11 08:26:04 IST",
+    "pulled_at_ist": "2026-12-11 11:33:17 IST",
     "balance": 99673.93,
     "equity": 99673.93,
     "open_profit": 0.0,
@@ -508,10 +508,10 @@
       "backfill_closed": 9,
       "live_closed": 5
     },
-    "generated_utc": "2026-12-11T02:56Z",
-    "generated_ist": "2026-12-11 08:26 IST",
+    "generated_utc": "2026-12-11T05:51Z",
+    "generated_ist": "2026-12-11 11:21 IST",
     "data_source": "mt5_broker_live",
-    "last_completed_bar_ist": "2026-12-11 06:30 IST",
+    "last_completed_bar_ist": "2026-12-11 09:30 IST",
     "backfill_start_ist": "2026-10-16 09:30 IST",
     "live_start_ist": "2026-11-14 05:30 IST",
     "pending_signals": {},
@@ -526,7 +526,7 @@
       "equity": 99673.93,
       "margin": 0.0,
       "profit": 0.0,
-      "pulled_at_utc": "2026-12-11T02:56:02.168548+00:00"
+      "pulled_at_utc": "2026-12-11T05:51:51.228158+00:00"
     },
     "trades": [
       {
@@ -912,7 +912,7 @@
   "ea": {
     "name": "GoldAIBridge",
     "chart": "XAUUSD M15",
-    "last_decision_read_ist": "2026-12-11 05:24:56 IST",
+    "last_decision_read_ist": "2026-12-11 08:27:43 IST",
     "last_decision_bias": "NONE"
   },
   "trades": [
@@ -973,10 +973,10 @@
   ],
   "equity_curve": [
     {
-      "t": "2026-12-04 03:43 IST",
+      "t": "2026-12-07 03:47 IST",
       "label": "EA start equity",
       "equity": 99673.93,
-      "sort": "2026-12-03T22:13:23+00:00"
+      "sort": "2026-12-06T22:17:59+00:00"
     },
     {
       "t": "2026-11-13 04:30 IST",
@@ -993,10 +993,10 @@
       "sort": "2026-11-13T07:41:28+02:00"
     },
     {
-      "t": "2026-12-11 08:26 IST",
+      "t": "2026-12-11 11:33 IST",
       "label": "Last known balance",
       "equity": 100046.1,
-      "sort": "2026-12-11T08:26:03.149496+05:30"
+      "sort": "2026-12-11T11:33:16.311815+05:30"
     }
   ],
   "stats": {
@@ -1113,7 +1113,7 @@
     }
   ],
   "notes": [
-    "Balance and equity are live from MT5 (pulled 2026-12-11 08:26:04 IST).",
+    "Balance and equity are live from MT5 (pulled 2026-12-11 11:33:17 IST).",
     "All live money figures come from MT5 result files, the EA journal, and MQL5 logs. No live broker quote is shown unless a file has a fresh one.",
     "Today's P&L vs the $100,046.10 start-of-day reference is $0.00 because both closed demo trades settled before that reference was recorded. Their combined P&L is +46.15 (including swap), which is already inside the current balance."
   ],

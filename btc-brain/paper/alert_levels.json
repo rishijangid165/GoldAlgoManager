@@ -22,5 +22,5 @@
     ],
     "note": "25 Nov 23:50 IST: short-squeeze from 57,257 to 60,083. Resistance 60,000-60,400 / 60,615-60,750; support 59,364-59,500, 58,750, 58,000. | 26 Nov 21:40 IST: intraday support ~59,890 (wick low, 4.6x vol); resistance 60,940-61,100. | 27 Nov 20:19 IST: dump to 59,350; 60,356-60,400 now resistance, intraday support 59,350. | 29 Nov 14:47 IST: dump to 58,411.5 on 3x vol; 58,750-58,900 now resistance; intraday support 58,411, then 58,000, 57,250. | 30 Nov 19:46 IST: intraday low 58,755; resistance 59,709-59,900; support 58,411, 58,000. | 30 Nov 20:43 IST: new intraday low 58,675 (4.35x vol). | 30 Nov 21:49 IST: new intraday low 58,430 (20:30 IST hour), support 58,411-58,430 holding. | 1 Dec 00:10 IST: new low 58,269, testing 58,411 support; next 58,000, 57,250. | 1 Dec 00:40 IST: 1H closed 58,257 below 58,411; 58,411-58,430 now resistance; supports 58,000, 57,250."
   },
-  "last_check": "2026-12-11 07:45 IST (script): 4H DOWN (close 46886.0, EMA50 49619); last 1H 06:30 IST O47332.5 H47458.0 L46980.5 C47236.5 vol 0.47x; trigger=no; XM positions=0."
+  "last_check": "2026-12-11 23:19 IST (script): 4H DOWN (close 46684.0, EMA50 49156); last 1H 21:30 IST O46689.5 H46938.5 L46406.5 C46722.0 vol 1.91x; trigger=no; XM positions=0."
 }
